@@ -2,12 +2,36 @@
   "updatedAt": "2026-12-07",
   "videos": [
     {
+      "id": "7716594939047496991",
+      "pinned": false,
+      "caption": "",
+      "postedAt": "2026-12-07",
+      "views": 511,
+      "viewsAt": "2026-12-07T21:54:34.065Z",
+      "poster": "/images/shop/7716594939047496991.jpg",
+      "productIds": [
+        "1732606342419157079"
+      ]
+    },
+    {
+      "id": "7716593698217217310",
+      "pinned": false,
+      "caption": "",
+      "postedAt": "2026-12-07",
+      "views": 465,
+      "viewsAt": "2026-12-07T21:54:37.040Z",
+      "poster": "/images/shop/7716593698217217310.jpg",
+      "productIds": [
+        "1732563365006840793"
+      ]
+    },
+    {
       "id": "7716355806236577037",
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-07",
-      "views": 597,
-      "viewsAt": "2026-12-07T08:14:13.609Z",
+      "views": 1025,
+      "viewsAt": "2026-12-07T21:54:40.200Z",
       "poster": "/images/shop/7716355806236577037.jpg",
       "productIds": [
         "1732413125303374302"
@@ -18,8 +42,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-06",
-      "views": 649,
-      "viewsAt": "2026-12-07T08:14:14.255Z",
+      "views": 901,
+      "viewsAt": "2026-12-07T21:54:43.622Z",
       "poster": "/images/shop/7716322756408659231.jpg",
       "productIds": [
         "1732771941898227833",
@@ -31,8 +55,8 @@
       "pinned": false,
       "caption": "Wearing a size small 🖤",
       "postedAt": "2026-12-06",
-      "views": 570,
-      "viewsAt": "2026-12-07T08:14:14.964Z",
+      "views": 1510,
+      "viewsAt": "2026-12-07T21:54:46.930Z",
       "poster": "/images/shop/7716320236030479647.jpg",
       "productIds": [
         "1732413125303374302"
@@ -43,8 +67,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-06",
-      "views": 879,
-      "viewsAt": "2026-12-07T08:14:15.594Z",
+      "views": 1820,
+      "viewsAt": "2026-12-07T21:54:49.594Z",
       "poster": "/images/shop/7716318293082131742.jpg",
       "productIds": [
         "1732802282783084588"
@@ -55,8 +79,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-06",
-      "views": 657,
-      "viewsAt": "2026-12-07T08:14:16.336Z",
+      "views": 1417,
+      "viewsAt": "2026-12-07T21:54:53.368Z",
       "poster": "/images/shop/7716317211220102431.jpg",
       "productIds": [
         "1731748247366767371"
@@ -67,8 +91,8 @@
       "pinned": false,
       "caption": "#oxyshred #energydrink #lcarnitine",
       "postedAt": "2026-12-06",
-      "views": 528,
-      "viewsAt": "2026-12-07T08:14:17.020Z",
+      "views": 1075,
+      "viewsAt": "2026-12-07T21:54:57.291Z",
       "poster": "/images/shop/7716312012380228895.jpg",
       "productIds": [
         "1729433039799751674"
@@ -79,8 +103,8 @@
       "pinned": false,
       "caption": "#yeoreo #matchingset",
       "postedAt": "2026-12-06",
-      "views": 1004,
-      "viewsAt": "2026-12-07T08:14:17.677Z",
+      "views": 1137,
+      "viewsAt": "2026-12-07T21:55:00.931Z",
       "poster": "/images/shop/7716030792366820622.jpg",
       "productIds": [
         "1732417914267997102",
@@ -92,8 +116,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-06",
-      "views": 1381,
-      "viewsAt": "2026-12-07T08:14:18.363Z",
+      "views": 1557,
+      "viewsAt": "2026-12-07T21:55:03.872Z",
       "poster": "/images/shop/7715986326272740638.jpg",
       "productIds": [
         "1732413125303374302"
@@ -453,8 +477,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-02",
-      "views": 94,
-      "viewsAt": "2026-12-02T21:35:08.602Z",
+      "views": 1041,
+      "viewsAt": "2026-12-07T21:55:14.237Z",
       "poster": "/images/shop/7714802329651842335.jpg",
       "productIds": [
         "1732827307535209317"
@@ -465,8 +489,8 @@
       "pinned": false,
       "caption": "#waisttraining #waisttrainer #shapeshe",
       "postedAt": "2026-12-02",
-      "views": 244,
-      "viewsAt": "2026-12-02T21:35:10.154Z",
+      "views": 11700,
+      "viewsAt": "2026-12-07T21:55:16.873Z",
       "poster": "/images/shop/7714788115394628894.jpg",
       "productIds": [
         "1731262278839865452"
@@ -477,8 +501,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-02",
-      "views": 104,
-      "viewsAt": "2026-12-02T21:35:11.564Z",
+      "views": 2402,
+      "viewsAt": "2026-12-07T21:55:17.249Z",
       "poster": "/images/shop/7714783824630041887.jpg",
       "productIds": [
         "1729400496256750490"
@@ -489,8 +513,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-02",
-      "views": 266,
-      "viewsAt": "2026-12-02T21:35:12.479Z",
+      "views": 3603,
+      "viewsAt": "2026-12-07T21:55:16.114Z",
       "poster": "/images/shop/7714763440010595615.jpg",
       "productIds": [
         "1732395377216753751"
@@ -501,8 +525,8 @@
       "pinned": false,
       "caption": "so flattering 🫒✨",
       "postedAt": "2026-12-02",
-      "views": 242,
-      "viewsAt": "2026-12-02T21:35:13.319Z",
+      "views": 3916,
+      "viewsAt": "2026-12-07T21:55:17.472Z",
       "poster": "/images/shop/7714759055922695455.jpg",
       "productIds": [
         "1732520381181891545"
@@ -513,8 +537,8 @@
       "pinned": false,
       "caption": "5’7 125lbs size xs",
       "postedAt": "2026-12-02",
-      "views": 1255,
-      "viewsAt": "2026-12-02T21:35:14.398Z",
+      "views": 2741,
+      "viewsAt": "2026-12-07T21:55:20.616Z",
       "poster": "/images/shop/7714562392117611789.jpg",
       "productIds": [
         "1732563365006840793"
@@ -525,8 +549,8 @@
       "pinned": false,
       "caption": "and comes in so many colors omg 🤎",
       "postedAt": "2026-12-02",
-      "views": 1138,
-      "viewsAt": "2026-12-02T21:35:15.417Z",
+      "views": 9079,
+      "viewsAt": "2026-12-07T21:55:20.529Z",
       "poster": "/images/shop/7714554365654142239.jpg",
       "productIds": [
         "1729488241357001815"
@@ -537,8 +561,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-12-02",
-      "views": 930,
-      "viewsAt": "2026-12-02T21:35:16.417Z",
+      "views": 1859,
+      "viewsAt": "2026-12-07T21:55:20.306Z",
       "poster": "/images/shop/7714518334158408991.jpg",
       "productIds": [
         "1731512383563600545"
@@ -549,8 +573,8 @@
       "pinned": false,
       "caption": "this red is so flattering omg ⭐️ #bandagedress #minidress",
       "postedAt": "2026-12-02",
-      "views": 2137,
-      "viewsAt": "2026-12-02T21:35:18.042Z",
+      "views": 3487,
+      "viewsAt": "2026-12-07T21:55:20.082Z",
       "poster": "/images/shop/7714516178164616479.jpg",
       "productIds": [
         "1732876395434119881"
@@ -561,8 +585,8 @@
       "pinned": false,
       "caption": "#snoopychristmas #snoopypajamas",
       "postedAt": "2026-12-02",
-      "views": 984,
-      "viewsAt": "2026-12-02T21:35:19.757Z",
+      "views": 8439,
+      "viewsAt": "2026-12-07T21:55:24.434Z",
       "poster": "/images/shop/7714515525287578910.jpg",
       "productIds": [
         "1732513115215794421"
@@ -1103,8 +1127,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-27",
-      "views": 2310,
-      "viewsAt": "2026-12-02T21:35:52.733Z",
+      "views": 3106,
+      "viewsAt": "2026-12-07T21:56:38.026Z",
       "poster": "/images/shop/7712966189621775646.jpg",
       "productIds": [
         "1729523948373513829"
@@ -1115,8 +1139,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-27",
-      "views": 549,
-      "viewsAt": "2026-12-02T21:35:53.796Z",
+      "views": 583,
+      "viewsAt": "2026-12-07T21:56:42.059Z",
       "poster": "/images/shop/7712950947512732959.jpg",
       "productIds": []
     },
@@ -1125,8 +1149,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-27",
-      "views": 663,
-      "viewsAt": "2026-12-02T21:35:53.829Z",
+      "views": 722,
+      "viewsAt": "2026-12-07T21:56:42.227Z",
       "poster": "/images/shop/7712947207481150751.jpg",
       "productIds": [
         "1732754032272642210",
@@ -1138,8 +1162,8 @@
       "pinned": false,
       "caption": "& I do this EVERYDAY ⏳⏳⏳ #waisttraining #waisttrainer",
       "postedAt": "2026-11-27",
-      "views": 6045,
-      "viewsAt": "2026-12-02T21:35:53.969Z",
+      "views": 7662,
+      "viewsAt": "2026-12-07T21:56:45.794Z",
       "poster": "/images/shop/7712939506843815181.jpg",
       "productIds": [
         "1731262278839865452"
@@ -1150,8 +1174,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-27",
-      "views": 2605,
-      "viewsAt": "2026-12-02T21:35:53.787Z",
+      "views": 3328,
+      "viewsAt": "2026-12-07T21:56:42.342Z",
       "poster": "/images/shop/7712933364449299725.jpg",
       "productIds": [
         "1732513115215794421"
@@ -2207,8 +2231,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-20",
-      "views": 1904,
-      "viewsAt": "2026-12-02T21:35:59.753Z",
+      "views": 1966,
+      "viewsAt": "2026-12-07T21:56:55.835Z",
       "poster": "/images/shop/7710057930078358814.jpg",
       "productIds": [
         "1732616011361390611"
@@ -2819,8 +2843,8 @@
       "pinned": false,
       "caption": "wearing a size xs! 🤎🐆",
       "postedAt": "2026-11-15",
-      "views": 3552,
-      "viewsAt": "2026-12-02T21:35:39.005Z",
+      "views": 3599,
+      "viewsAt": "2026-12-07T21:56:03.451Z",
       "poster": "/images/shop/7708232995060141325.jpg",
       "productIds": [
         "1732068087703311321"
@@ -2831,8 +2855,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-15",
-      "views": 3747,
-      "viewsAt": "2026-12-02T21:35:38.913Z",
+      "views": 3782,
+      "viewsAt": "2026-12-07T21:56:01.467Z",
       "poster": "/images/shop/7708226011661438239.jpg",
       "productIds": [
         "1732538908900626467"
@@ -3062,8 +3086,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-13",
-      "views": 5475,
-      "viewsAt": "2026-12-02T21:35:55.935Z",
+      "views": 5538,
+      "viewsAt": "2026-12-07T21:56:48.371Z",
       "poster": "/images/shop/7707792346317901087.jpg",
       "productIds": [
         "1732068087703311321",
@@ -3075,8 +3099,8 @@
       "pinned": false,
       "caption": "#oxyshred putting their most viral products FOR THAT PRICE is crazy ⭐️ #preworkout #creatine #gymsupplements",
       "postedAt": "2026-11-13",
-      "views": 1680,
-      "viewsAt": "2026-12-02T21:35:51.710Z",
+      "views": 1683,
+      "viewsAt": "2026-12-07T21:56:38.606Z",
       "poster": "/images/shop/7707774139460783391.jpg",
       "productIds": [
         "1731932745182778362",
@@ -3090,8 +3114,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-13",
-      "views": 4600,
-      "viewsAt": "2026-12-02T21:35:55.827Z",
+      "views": 5309,
+      "viewsAt": "2026-12-07T21:56:45.779Z",
       "poster": "/images/shop/7707768384922029342.jpg",
       "productIds": [
         "1732726893597921893",
@@ -3104,7 +3128,7 @@
       "caption": "",
       "postedAt": "2026-11-13",
       "views": 19700,
-      "viewsAt": "2026-12-02T21:35:56.761Z",
+      "viewsAt": "2026-12-07T21:56:48.382Z",
       "poster": "/images/shop/7707766026745777438.jpg",
       "productIds": [
         "1732519290210652247"
@@ -3115,8 +3139,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-13",
-      "views": 7294,
-      "viewsAt": "2026-12-02T21:35:56.906Z",
+      "views": 7830,
+      "viewsAt": "2026-12-07T21:56:48.635Z",
       "poster": "/images/shop/7707702460810382623.jpg",
       "productIds": [
         "1732674012743307308"
@@ -3127,8 +3151,8 @@
       "pinned": false,
       "caption": "Wearing a size xs and I’m a B cup ✨",
       "postedAt": "2026-11-13",
-      "views": 2797,
-      "viewsAt": "2026-12-02T21:35:57.855Z",
+      "views": 3014,
+      "viewsAt": "2026-12-07T21:56:52.269Z",
       "poster": "/images/shop/7707689978792250654.jpg",
       "productIds": [
         "1732444024501670757"
@@ -3139,8 +3163,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-13",
-      "views": 7874,
-      "viewsAt": "2026-12-02T21:35:56.730Z",
+      "views": 8375,
+      "viewsAt": "2026-12-07T21:56:48.027Z",
       "poster": "/images/shop/7707689737150090527.jpg",
       "productIds": [
         "1729444066603274853"
@@ -3151,8 +3175,8 @@
       "pinned": false,
       "caption": "#bbljeans OKAY THEYRE WORTH THE HYPE",
       "postedAt": "2026-11-13",
-      "views": 1505,
-      "viewsAt": "2026-12-02T21:35:56.909Z",
+      "views": 1511,
+      "viewsAt": "2026-12-07T21:56:50.962Z",
       "poster": "/images/shop/7707689594426248479.jpg",
       "productIds": [
         "1732412928253268991"
@@ -3163,8 +3187,8 @@
       "pinned": false,
       "caption": "every morning while I get ready 🤝✨ #waisttrainingjourney #waisttraining #waisttrainer",
       "postedAt": "2026-11-13",
-      "views": 4556,
-      "viewsAt": "2026-12-02T21:35:54.895Z",
+      "views": 4567,
+      "viewsAt": "2026-12-07T21:56:45.529Z",
       "poster": "/images/shop/7707688430033046814.jpg",
       "productIds": [
         "1731262278839865452"
@@ -3175,8 +3199,8 @@
       "pinned": false,
       "caption": "the fur cuffs > 🖤✨",
       "postedAt": "2026-11-13",
-      "views": 2601,
-      "viewsAt": "2026-12-02T21:35:57.953Z",
+      "views": 2639,
+      "viewsAt": "2026-12-07T21:56:52.311Z",
       "poster": "/images/shop/7707687702514109726.jpg",
       "productIds": [
         "1731650540875780686"
@@ -3670,8 +3694,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-10",
-      "views": 1171,
-      "viewsAt": "2026-12-02T21:35:49.449Z",
+      "views": 1361,
+      "viewsAt": "2026-12-07T21:56:28.881Z",
       "poster": "/images/shop/7706621715538873630.jpg",
       "productIds": [
         "1732320503801024535"
@@ -3682,8 +3706,8 @@
       "pinned": false,
       "caption": "#oldnavy #fleeceoutfit",
       "postedAt": "2026-11-10",
-      "views": 5310,
-      "viewsAt": "2026-12-02T21:35:52.736Z",
+      "views": 5582,
+      "viewsAt": "2026-12-07T21:56:37.966Z",
       "poster": "/images/shop/7706612331186228510.jpg",
       "productIds": [
         "1732627180768760487",
@@ -4165,8 +4189,8 @@
       "pinned": false,
       "caption": "revice has such cute drops rn!",
       "postedAt": "2026-11-07",
-      "views": 1914,
-      "viewsAt": "2026-12-02T21:35:29.477Z",
+      "views": 2035,
+      "viewsAt": "2026-12-07T21:55:42.045Z",
       "poster": "/images/shop/7705443082510060830.jpg",
       "productIds": [
         "1732723606985347499"
@@ -4177,8 +4201,8 @@
       "pinned": false,
       "caption": "#blackfriday #activewearforwomen",
       "postedAt": "2026-11-07",
-      "views": 2049,
-      "viewsAt": "2026-12-02T21:35:29.992Z",
+      "views": 2070,
+      "viewsAt": "2026-12-07T21:55:46.120Z",
       "poster": "/images/shop/7705442606586547487.jpg",
       "productIds": [
         "1732575684212855454",
@@ -4190,8 +4214,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-07",
-      "views": 44000,
-      "viewsAt": "2026-12-02T21:35:29.269Z",
+      "views": 46900,
+      "viewsAt": "2026-12-07T21:55:42.484Z",
       "poster": "/images/shop/7705441517783092510.jpg",
       "productIds": [
         "1732801771377234347"
@@ -4652,8 +4676,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-05",
-      "views": 3361,
-      "viewsAt": "2026-12-02T21:35:43.840Z",
+      "views": 3719,
+      "viewsAt": "2026-12-07T21:56:18.234Z",
       "poster": "/images/shop/7704477461446216990.jpg",
       "productIds": [
         "1732536192117609050"
@@ -4664,8 +4688,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-05",
-      "views": 499,
-      "viewsAt": "2026-12-02T21:35:45.366Z",
+      "views": 502,
+      "viewsAt": "2026-12-07T21:56:21.878Z",
       "poster": "/images/shop/7704471196435369246.jpg",
       "productIds": [
         "1732577929186218532"
@@ -5307,8 +5331,8 @@
       "pinned": false,
       "caption": "love these! wearing a size xs ❤️#yeoreo #capris #matchingset",
       "postedAt": "2026-11-02",
-      "views": 38400,
-      "viewsAt": "2026-12-02T21:35:30.988Z",
+      "views": 39400,
+      "viewsAt": "2026-12-07T21:55:45.973Z",
       "poster": "/images/shop/7703625554938924319.jpg",
       "productIds": [
         "1732563365006840793"
@@ -5319,8 +5343,8 @@
       "pinned": false,
       "caption": "perf for thanksgiving or Christmas dinner ✨♥️",
       "postedAt": "2026-11-02",
-      "views": 3399,
-      "viewsAt": "2026-12-02T21:35:32.653Z",
+      "views": 3424,
+      "viewsAt": "2026-12-07T21:55:49.936Z",
       "poster": "/images/shop/7703620445660040479.jpg",
       "productIds": [
         "1732716859950338761"
@@ -5331,8 +5355,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-11-02",
-      "views": 1499,
-      "viewsAt": "2026-12-02T21:35:31.108Z",
+      "views": 1530,
+      "viewsAt": "2026-12-07T21:55:47.141Z",
       "poster": "/images/shop/7703427803215105310.jpg",
       "productIds": [
         "1732404843412296107"
@@ -5343,8 +5367,8 @@
       "pinned": false,
       "caption": "linked for my baddies that need a cute boot 🤎 #stevemadden #slouchyboots",
       "postedAt": "2026-11-02",
-      "views": 2442,
-      "viewsAt": "2026-12-02T21:35:34.059Z",
+      "views": 2513,
+      "viewsAt": "2026-12-07T21:55:53.295Z",
       "poster": "/images/shop/7703427393662242078.jpg",
       "productIds": [
         "1732535530375319851"
@@ -5367,8 +5391,8 @@
       "pinned": false,
       "caption": "#goingouttop of my dreams!",
       "postedAt": "2026-11-02",
-      "views": 28000,
-      "viewsAt": "2026-12-02T21:35:36.866Z",
+      "views": 28200,
+      "viewsAt": "2026-12-07T21:55:57.844Z",
       "poster": "/images/shop/7703408733837069599.jpg",
       "productIds": [
         "1732323567170130007"
@@ -5379,8 +5403,8 @@
       "pinned": false,
       "caption": "wearing a size small ❄️",
       "postedAt": "2026-11-02",
-      "views": 1179,
-      "viewsAt": "2026-12-02T21:35:31.731Z",
+      "views": 1183,
+      "viewsAt": "2026-12-07T21:55:51.015Z",
       "poster": "/images/shop/7703403738672696607.jpg",
       "productIds": [
         "1732424947537973271"
@@ -5391,8 +5415,8 @@
       "pinned": false,
       "caption": "It’s giving snatched ⭐️",
       "postedAt": "2026-11-02",
-      "views": 10700,
-      "viewsAt": "2026-12-02T21:35:32.904Z",
+      "views": 10900,
+      "viewsAt": "2026-12-07T21:55:50.303Z",
       "poster": "/images/shop/7703385874754571550.jpg",
       "productIds": [
         "1732716859950338761"
@@ -5403,8 +5427,8 @@
       "pinned": false,
       "caption": "obsessed with #skims holiday pjs ♥️",
       "postedAt": "2026-11-01",
-      "views": 8368,
-      "viewsAt": "2026-12-02T21:35:33.559Z",
+      "views": 8453,
+      "viewsAt": "2026-12-07T21:55:50.439Z",
       "poster": "/images/shop/7703334490755599646.jpg",
       "productIds": [
         "1732801916055229285"
@@ -5415,8 +5439,8 @@
       "pinned": false,
       "caption": "#revicedenim",
       "postedAt": "2026-11-01",
-      "views": 7706,
-      "viewsAt": "2026-12-02T21:35:38.027Z",
+      "views": 7831,
+      "viewsAt": "2026-12-07T21:56:01.323Z",
       "poster": "/images/shop/7703330516065406238.jpg",
       "productIds": []
     },
@@ -7156,8 +7180,8 @@
       "pinned": false,
       "caption": "these are too good #goodamerican #lowrisejeans #cutejeans",
       "postedAt": "2026-10-23",
-      "views": 3192,
-      "viewsAt": "2026-12-02T21:35:25.347Z",
+      "views": 3203,
+      "viewsAt": "2026-12-07T21:55:31.895Z",
       "poster": "/images/shop/7699869022866689310.jpg",
       "productIds": [
         "1732492106240791450"
@@ -7492,8 +7516,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-21",
-      "views": 19700,
-      "viewsAt": "2026-12-02T21:35:41.898Z",
+      "views": 20700,
+      "viewsAt": "2026-12-07T21:56:11.200Z",
       "poster": "/images/shop/7699129825545440542.jpg",
       "productIds": [
         "1732534600028951516"
@@ -7504,8 +7528,8 @@
       "pinned": false,
       "caption": "@Pavoi Active ✨☁️ #activewearforwomen #pavoiactive #pilatesoutfit",
       "postedAt": "2026-10-21",
-      "views": 1354,
-      "viewsAt": "2026-12-02T21:35:45.294Z",
+      "views": 1357,
+      "viewsAt": "2026-12-07T21:56:18.753Z",
       "poster": "/images/shop/7699129285700865310.jpg",
       "productIds": [
         "1732428616482788266"
@@ -7516,8 +7540,8 @@
       "pinned": false,
       "caption": "this fabric feels like a literal CLOUD ☁️✨ #workouttank #activewearforwomen",
       "postedAt": "2026-10-21",
-      "views": 925,
-      "viewsAt": "2026-12-02T21:35:39.938Z",
+      "views": 932,
+      "viewsAt": "2026-12-07T21:56:05.617Z",
       "poster": "/images/shop/7699128411775700254.jpg",
       "productIds": [
         "1732428548873950122"
@@ -7528,8 +7552,8 @@
       "pinned": false,
       "caption": "#pavoiactive #pavoi did their big one with this cloud fabric !! ☁️✨",
       "postedAt": "2026-10-21",
-      "views": 674,
-      "viewsAt": "2026-12-02T21:35:47.941Z",
+      "views": 678,
+      "viewsAt": "2026-12-07T21:56:25.797Z",
       "poster": "/images/shop/7699127874002898207.jpg",
       "productIds": [
         "1732428668066370474"
@@ -7540,8 +7564,8 @@
       "pinned": false,
       "caption": "#pilatesoutfit asf!!! 🩵💘",
       "postedAt": "2026-10-21",
-      "views": 6035,
-      "viewsAt": "2026-12-02T21:35:40.941Z",
+      "views": 6069,
+      "viewsAt": "2026-12-07T21:56:07.908Z",
       "poster": "/images/shop/7699127389636332831.jpg",
       "productIds": [
         "1729518427588236311"
@@ -7744,8 +7768,8 @@
       "pinned": false,
       "caption": "#yeoreo #activewearset",
       "postedAt": "2026-10-20",
-      "views": 4073,
-      "viewsAt": "2026-12-02T21:35:49.047Z",
+      "views": 4088,
+      "viewsAt": "2026-12-07T21:56:29.184Z",
       "poster": "/images/shop/7698802153975975199.jpg",
       "productIds": [
         "1732520381181891545"
@@ -7756,8 +7780,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-20",
-      "views": 6354,
-      "viewsAt": "2026-12-02T21:35:46.250Z",
+      "views": 6856,
+      "viewsAt": "2026-12-07T21:56:20.933Z",
       "poster": "/images/shop/7698801624642358559.jpg",
       "productIds": [
         "1729516773885384636"
@@ -9904,8 +9928,8 @@
       "pinned": false,
       "caption": "sized up to a medium & thank gosh I did!",
       "postedAt": "2026-10-11",
-      "views": 37900,
-      "viewsAt": "2026-12-01T22:40:57.299Z",
+      "views": 38400,
+      "viewsAt": "2026-12-07T21:55:06.230Z",
       "poster": "/images/shop/7695466432896699678.jpg",
       "productIds": [
         "1732685982817489567"
@@ -9988,8 +10012,8 @@
       "pinned": false,
       "caption": "so so good ✨ #ogl #multiweartop #3in1top #bratop",
       "postedAt": "2026-10-11",
-      "views": 3071,
-      "viewsAt": "2026-12-01T22:40:57.866Z",
+      "views": 3109,
+      "viewsAt": "2026-12-07T21:55:07.276Z",
       "poster": "/images/shop/7695212215581855007.jpg",
       "productIds": [
         "1731640939771105316"
@@ -10036,8 +10060,8 @@
       "pinned": false,
       "caption": "wearing a size xs 🩵🩶",
       "postedAt": "2026-10-10",
-      "views": 130000,
-      "viewsAt": "2026-12-01T22:40:56.944Z",
+      "views": 133300,
+      "viewsAt": "2026-12-07T21:55:06.802Z",
       "poster": "/images/shop/7695188419995110686.jpg",
       "productIds": [
         "1732465854762356823"
@@ -10097,7 +10121,7 @@
       "caption": "sexy but covered up <3 #piratecostume",
       "postedAt": "2026-10-10",
       "views": 31100,
-      "viewsAt": "2026-12-01T22:40:58.722Z",
+      "viewsAt": "2026-12-07T21:55:06.907Z",
       "poster": "/images/shop/7695157572583558431.jpg",
       "productIds": [
         "1731684545402213210"
@@ -10108,8 +10132,8 @@
       "pinned": false,
       "caption": "cutest jacket ever! even cuter with capris and a kitten heel! ✨",
       "postedAt": "2026-10-10",
-      "views": 9124,
-      "viewsAt": "2026-12-02T21:35:20.848Z",
+      "views": 9133,
+      "viewsAt": "2026-12-07T21:55:24.043Z",
       "poster": "/images/shop/7695156092904525086.jpg",
       "productIds": [
         "1730146693759865820"
@@ -10120,8 +10144,8 @@
       "pinned": false,
       "caption": "✨ #turtlenecksweater #cutetop #falloutfits #falltops #fallsweaters",
       "postedAt": "2026-10-10",
-      "views": 11400,
-      "viewsAt": "2026-12-01T22:40:58.831Z",
+      "views": 11500,
+      "viewsAt": "2026-12-07T21:55:10.122Z",
       "poster": "/images/shop/7695147576852614431.jpg",
       "productIds": [
         "1729535182058067031"
@@ -10144,8 +10168,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-10",
-      "views": 129900,
-      "viewsAt": "2026-12-01T22:40:58.728Z",
+      "views": 140600,
+      "viewsAt": "2026-12-07T21:55:10.072Z",
       "poster": "/images/shop/7695085582594084126.jpg",
       "productIds": [
         "1732436297471594519"
@@ -10156,8 +10180,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-10",
-      "views": 5248,
-      "viewsAt": "2026-12-01T22:41:00.520Z",
+      "views": 5296,
+      "viewsAt": "2026-12-07T21:55:13.598Z",
       "poster": "/images/shop/7695084259412954398.jpg",
       "productIds": [
         "1732584780435394647"
@@ -10168,8 +10192,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-10",
-      "views": 965,
-      "viewsAt": "2026-12-02T21:35:25.436Z",
+      "views": 981,
+      "viewsAt": "2026-12-07T21:55:31.286Z",
       "poster": "/images/shop/7695081939761483039.jpg",
       "productIds": [
         "1732434955097445221"
@@ -10180,8 +10204,8 @@
       "pinned": false,
       "caption": "#skims wearing a size small 🩶",
       "postedAt": "2026-10-10",
-      "views": 876,
-      "viewsAt": "2026-12-01T22:40:59.715Z",
+      "views": 894,
+      "viewsAt": "2026-12-07T21:55:09.923Z",
       "poster": "/images/shop/7695081314298383647.jpg",
       "productIds": [
         "1732434955097445221"
@@ -10192,8 +10216,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-10",
-      "views": 9056,
-      "viewsAt": "2026-12-01T22:41:00.306Z",
+      "views": 9063,
+      "viewsAt": "2026-12-07T21:55:14.362Z",
       "poster": "/images/shop/7695080461810355487.jpg",
       "productIds": [
         "1732563365006840793"
@@ -10204,8 +10228,8 @@
       "pinned": false,
       "caption": "my favorite ever 🩶 #skimspajamas #skims #skimstryon",
       "postedAt": "2026-10-10",
-      "views": 877,
-      "viewsAt": "2026-12-02T21:35:23.018Z",
+      "views": 920,
+      "viewsAt": "2026-12-07T21:55:27.781Z",
       "poster": "/images/shop/7695070301419359518.jpg",
       "productIds": [
         "1732434955097445221"
@@ -10216,8 +10240,8 @@
       "pinned": false,
       "caption": "so cute ✨ #cutetop #falloutfits #cidersuperbrandday #falldealsforyou",
       "postedAt": "2026-10-10",
-      "views": 6161,
-      "viewsAt": "2026-12-01T22:40:59.963Z",
+      "views": 6202,
+      "viewsAt": "2026-12-07T21:55:14.293Z",
       "poster": "/images/shop/7694880330620210462.jpg",
       "productIds": [
         "1732584780435394647"
@@ -10228,8 +10252,8 @@
       "pinned": false,
       "caption": "ultimate pilates princess outfit 🩵 #pilatesoutfit #activewearforwomen",
       "postedAt": "2026-10-10",
-      "views": 3864,
-      "viewsAt": "2026-12-02T21:35:20.674Z",
+      "views": 3873,
+      "viewsAt": "2026-12-07T21:55:23.496Z",
       "poster": "/images/shop/7694879579458112799.jpg",
       "productIds": [
         "1729518427588236311"
@@ -10241,7 +10265,7 @@
       "caption": "#eadem #eademlechouchou #eademlipbalm #makeupbundle #lipcombo",
       "postedAt": "2026-10-10",
       "views": 1495,
-      "viewsAt": "2026-12-01T22:40:58.887Z",
+      "viewsAt": "2026-12-07T21:55:10.961Z",
       "poster": "/images/shop/7694846237689826591.jpg",
       "productIds": [
         "1732399884565778488"
@@ -10252,8 +10276,8 @@
       "pinned": false,
       "caption": "a good jean + kitten heel #cutejeans",
       "postedAt": "2026-10-10",
-      "views": 1617,
-      "viewsAt": "2026-12-02T21:35:20.716Z",
+      "views": 1624,
+      "viewsAt": "2026-12-07T21:55:23.755Z",
       "poster": "/images/shop/7694822872744873246.jpg",
       "productIds": [
         "1732350298618434247"
@@ -10265,7 +10289,7 @@
       "caption": "#halloweencostume #cutehalloween #costumeideas #halloweenparty",
       "postedAt": "2026-10-10",
       "views": 3461,
-      "viewsAt": "2026-12-02T21:35:25.460Z",
+      "viewsAt": "2026-12-07T21:55:31.627Z",
       "poster": "/images/shop/7694822101802437918.jpg",
       "productIds": [
         "1731684545402213210"
@@ -10277,7 +10301,7 @@
       "caption": "🔨🚜👷🏽‍♀️#halloweencostume #cutehalloween #costumeideas #halloweenparty",
       "postedAt": "2026-10-09",
       "views": 19400,
-      "viewsAt": "2026-12-02T21:35:22.921Z",
+      "viewsAt": "2026-12-07T21:55:27.672Z",
       "poster": "/images/shop/7694820687780924702.jpg",
       "productIds": [
         "1729586163487904602"
@@ -10288,8 +10312,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-09",
-      "views": 12000,
-      "viewsAt": "2026-12-02T21:35:24.407Z",
+      "views": 12100,
+      "viewsAt": "2026-12-07T21:55:30.727Z",
       "poster": "/images/shop/7694809321762196766.jpg",
       "productIds": [
         "1732519290210652247"
@@ -10312,8 +10336,8 @@
       "pinned": false,
       "caption": "& on sale rn ⭐️ #hoodie",
       "postedAt": "2026-10-09",
-      "views": 5623,
-      "viewsAt": "2026-12-02T21:35:22.020Z",
+      "views": 5630,
+      "viewsAt": "2026-12-07T21:55:27.548Z",
       "poster": "/images/shop/7694806968694852895.jpg",
       "productIds": [
         "1732413125303374302"
@@ -10324,8 +10348,8 @@
       "pinned": false,
       "caption": "✨💘 #yeoreo #capris #capriset #caprileggings #activewearforwomen",
       "postedAt": "2026-10-09",
-      "views": 10200,
-      "viewsAt": "2026-12-02T21:35:26.514Z",
+      "views": 10400,
+      "viewsAt": "2026-12-07T21:55:39.096Z",
       "poster": "/images/shop/7694805102489619742.jpg",
       "productIds": [
         "1732563365006840793"
@@ -10336,8 +10360,8 @@
       "pinned": false,
       "caption": "#ogltop #bratop #basictop #qualityclothing",
       "postedAt": "2026-10-09",
-      "views": 3672,
-      "viewsAt": "2026-12-02T21:35:26.421Z",
+      "views": 3677,
+      "viewsAt": "2026-12-07T21:55:35.728Z",
       "poster": "/images/shop/7694798172702444830.jpg",
       "productIds": [
         "1732553958889721892"
@@ -10348,8 +10372,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-09",
-      "views": 105300,
-      "viewsAt": "2026-12-02T21:35:27.452Z",
+      "views": 112900,
+      "viewsAt": "2026-12-07T21:55:38.377Z",
       "poster": "/images/shop/7694796615265144094.jpg",
       "productIds": [
         "1732357239054307594"
@@ -10360,8 +10384,8 @@
       "pinned": false,
       "caption": "linked for yall 💘⭐️ yes they’re THAT good #yeoreo #yogatop #offshouldertop",
       "postedAt": "2026-10-09",
-      "views": 3490,
-      "viewsAt": "2026-12-02T21:35:29.508Z",
+      "views": 3539,
+      "viewsAt": "2026-12-07T21:55:42.988Z",
       "poster": "/images/shop/7694795704635575583.jpg",
       "productIds": [
         "1732417914267997102"
@@ -10372,8 +10396,8 @@
       "pinned": false,
       "caption": "love me a cozy quarter zip fleece ⭐️ #fleecejacket #falloutfits #cozyjacket",
       "postedAt": "2026-10-09",
-      "views": 935,
-      "viewsAt": "2026-12-02T21:35:26.492Z",
+      "views": 961,
+      "viewsAt": "2026-12-07T21:55:35.224Z",
       "poster": "/images/shop/7694794466720304414.jpg",
       "productIds": [
         "1731742971903185272"
@@ -10384,8 +10408,8 @@
       "pinned": false,
       "caption": "adorableee & they have so many color options 🤍 #cutetop #batwingtop #knittop #shopcider",
       "postedAt": "2026-10-09",
-      "views": 3174,
-      "viewsAt": "2026-12-02T21:35:27.737Z",
+      "views": 3187,
+      "viewsAt": "2026-12-07T21:55:38.993Z",
       "poster": "/images/shop/7694793118918446367.jpg",
       "productIds": []
     },
@@ -10394,8 +10418,8 @@
       "pinned": false,
       "caption": "#pilatesoutfit is UNMATCHED 💘",
       "postedAt": "2026-10-09",
-      "views": 4199,
-      "viewsAt": "2026-12-02T21:35:26.367Z",
+      "views": 4222,
+      "viewsAt": "2026-12-07T21:55:35.189Z",
       "poster": "/images/shop/7694792006811356446.jpg",
       "productIds": [
         "1732436297471594519"
@@ -10406,8 +10430,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-09",
-      "views": 7198,
-      "viewsAt": "2026-12-02T21:35:34.925Z",
+      "views": 7229,
+      "viewsAt": "2026-12-07T21:55:54.753Z",
       "poster": "/images/shop/7694791437707119903.jpg",
       "productIds": [
         "1732521927619678818"
@@ -10418,8 +10442,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-09",
-      "views": 2021,
-      "viewsAt": "2026-12-02T21:35:37.815Z",
+      "views": 2029,
+      "viewsAt": "2026-12-07T21:55:57.956Z",
       "poster": "/images/shop/7694789234594467103.jpg",
       "productIds": []
     },
@@ -10428,8 +10452,8 @@
       "pinned": false,
       "caption": "@aelfriceden_official #aelfriceden  discount code: partid25 for 25% off ⭐️",
       "postedAt": "2026-10-09",
-      "views": 7600000,
-      "viewsAt": "2026-12-02T21:35:27.474Z",
+      "views": 7900000,
+      "viewsAt": "2026-12-07T21:55:38.700Z",
       "poster": "/images/shop/7694785956741778719.jpg",
       "productIds": []
     },
@@ -10438,8 +10462,8 @@
       "pinned": false,
       "caption": "new #patricktablush and I have no idea which I like better, both shades are gorgeous ⭐️✨ #patricktabeauty #patrickta #blushduo #blushreview",
       "postedAt": "2026-10-09",
-      "views": 7821,
-      "viewsAt": "2026-12-02T21:35:37.859Z",
+      "views": 8264,
+      "viewsAt": "2026-12-07T21:55:56.940Z",
       "poster": "/images/shop/7694781577779367198.jpg",
       "productIds": [
         "1732680878572016276"
@@ -10450,8 +10474,8 @@
       "pinned": false,
       "caption": "omg shade ESPRESSO is TEA🤎#patrickta #patricktalipgloss #patricktabeauty #lipglossbundles #makeupbundle",
       "postedAt": "2026-10-09",
-      "views": 1707,
-      "viewsAt": "2026-12-02T21:35:28.407Z",
+      "views": 1724,
+      "viewsAt": "2026-12-07T21:55:41.968Z",
       "poster": "/images/shop/7694717181266824479.jpg",
       "productIds": [
         "1732680869519266452"
@@ -10462,8 +10486,8 @@
       "pinned": false,
       "caption": "#fdrhoodie #oversizedhoodie #hoodie #streetwearhoodie #hoodieseason",
       "postedAt": "2026-10-09",
-      "views": 7713,
-      "viewsAt": "2026-12-02T21:35:34.964Z",
+      "views": 7985,
+      "viewsAt": "2026-12-07T21:55:54.499Z",
       "poster": "/images/shop/7694701736740654366.jpg",
       "productIds": [
         "1732413125303374302"
@@ -10474,8 +10498,8 @@
       "pinned": false,
       "caption": "#columbiafleece #fleece",
       "postedAt": "2026-10-09",
-      "views": 17400,
-      "viewsAt": "2026-12-02T21:35:25.513Z",
+      "views": 17800,
+      "viewsAt": "2026-12-07T21:55:35.711Z",
       "poster": "/images/shop/7694700845757123870.jpg",
       "productIds": [
         "1732616619103064083"
@@ -10486,8 +10510,8 @@
       "pinned": false,
       "caption": "(size xs) ✨🖤 #yeoreo #2pcset #capris #activewearforwomen",
       "postedAt": "2026-10-09",
-      "views": 20100,
-      "viewsAt": "2026-12-02T21:35:31.383Z",
+      "views": 20300,
+      "viewsAt": "2026-12-07T21:55:45.801Z",
       "poster": "/images/shop/7694684056868392222.jpg",
       "productIds": [
         "1732563365006840793"
@@ -10498,8 +10522,8 @@
       "pinned": false,
       "caption": "#yeoreo #2pcset #activewearforwomen",
       "postedAt": "2026-10-09",
-      "views": 962400,
-      "viewsAt": "2026-12-02T21:35:37.926Z",
+      "views": 976000,
+      "viewsAt": "2026-12-07T21:55:57.886Z",
       "poster": "/images/shop/7694681780296650014.jpg",
       "productIds": [
         "1732563365006840793"
@@ -10510,8 +10534,8 @@
       "pinned": false,
       "caption": "#yeoreo knew what they were doing with these buttery soft active sets",
       "postedAt": "2026-10-09",
-      "views": 2772,
-      "viewsAt": "2026-12-02T21:35:22.968Z",
+      "views": 2779,
+      "viewsAt": "2026-12-07T21:55:27.873Z",
       "poster": "/images/shop/7694680470893727006.jpg",
       "productIds": [
         "1732563365006840793"
@@ -10522,8 +10546,8 @@
       "pinned": false,
       "caption": "#drmelaxin #drmelaxincalcium #firmingskincare #skincare",
       "postedAt": "2026-10-09",
-      "views": 2030,
-      "viewsAt": "2026-12-02T21:35:40.894Z",
+      "views": 2036,
+      "viewsAt": "2026-12-07T21:56:06.547Z",
       "poster": "/images/shop/7694676183488662814.jpg",
       "productIds": [
         "1731997246433955867"
@@ -10534,8 +10558,8 @@
       "pinned": false,
       "caption": "#patrickta never misses with these blush duos & the gloss is FIRE ⭐️ #patricktabeauty 💘💘",
       "postedAt": "2026-10-09",
-      "views": 4874,
-      "viewsAt": "2026-12-02T21:35:40.890Z",
+      "views": 5023,
+      "viewsAt": "2026-12-07T21:56:06.730Z",
       "poster": "/images/shop/7694521680701508894.jpg",
       "productIds": [
         "1732680878572016276"
@@ -10546,8 +10570,8 @@
       "pinned": false,
       "caption": "obsessed with these tops rn #cutetop #falloutfits #cidersuperbrandday #falldealsforyou",
       "postedAt": "2026-10-09",
-      "views": 5732,
-      "viewsAt": "2026-12-02T21:35:41.865Z",
+      "views": 5784,
+      "viewsAt": "2026-12-07T21:56:10.995Z",
       "poster": "/images/shop/7694482592573263135.jpg",
       "productIds": [
         "1732584780435394647"
@@ -10559,7 +10583,7 @@
       "caption": "perfect for pilates ⭐️💘 #pilatesoutfit #activewearforwomen",
       "postedAt": "2026-10-09",
       "views": 24600,
-      "viewsAt": "2026-12-02T21:35:41.908Z",
+      "viewsAt": "2026-12-07T21:56:15.161Z",
       "poster": "/images/shop/7694480547061484831.jpg",
       "productIds": [
         "1732437924571418647"
@@ -10570,8 +10594,8 @@
       "pinned": false,
       "caption": "&& it’s double lined 🩵 #capris #2pcset",
       "postedAt": "2026-10-09",
-      "views": 4070,
-      "viewsAt": "2026-12-02T21:35:43.136Z",
+      "views": 4092,
+      "viewsAt": "2026-12-07T21:56:15.026Z",
       "poster": "/images/shop/7694479637325335839.jpg",
       "productIds": [
         "1729511909473097555"
@@ -10582,8 +10606,8 @@
       "pinned": false,
       "caption": "✨ #kristinesshair",
       "postedAt": "2026-10-09",
-      "views": 1178,
-      "viewsAt": "2026-12-02T21:35:35.088Z",
+      "views": 1181,
+      "viewsAt": "2026-12-07T21:55:53.810Z",
       "poster": "/images/shop/7694472980100861214.jpg",
       "productIds": [
         "1732552422701437563"
@@ -10594,8 +10618,8 @@
       "pinned": false,
       "caption": "#kristinesshair #hairgloss",
       "postedAt": "2026-10-09",
-      "views": 5064,
-      "viewsAt": "2026-12-02T21:35:40.953Z",
+      "views": 5144,
+      "viewsAt": "2026-12-07T21:56:11.851Z",
       "poster": "/images/shop/7694471189577633055.jpg",
       "productIds": [
         "1732552501619757691"
@@ -10606,8 +10630,8 @@
       "pinned": false,
       "caption": "🤎🩶🤍 #fdr #baggyjeans #cooljeans",
       "postedAt": "2026-10-08",
-      "views": 289300,
-      "viewsAt": "2026-12-02T21:35:44.793Z",
+      "views": 298500,
+      "viewsAt": "2026-12-07T21:56:17.075Z",
       "poster": "/images/shop/7694435016092388639.jpg",
       "productIds": [
         "1732374872930882014"
@@ -10618,8 +10642,8 @@
       "pinned": false,
       "caption": "#microskirt #denimskirt #miniskirt #danielleguizio",
       "postedAt": "2026-10-08",
-      "views": 20800,
-      "viewsAt": "2026-12-02T21:35:46.258Z",
+      "views": 22600,
+      "viewsAt": "2026-12-07T21:56:22.399Z",
       "poster": "/images/shop/7694407042081099039.jpg",
       "productIds": [
         "1731531309535499241"
@@ -10630,8 +10654,8 @@
       "pinned": false,
       "caption": "#shopcider #cidertop",
       "postedAt": "2026-10-08",
-      "views": 10100,
-      "viewsAt": "2026-12-02T21:35:39.131Z",
+      "views": 10200,
+      "viewsAt": "2026-12-07T21:56:01.073Z",
       "poster": "/images/shop/7694368942369803550.jpg",
       "productIds": [
         "1732584780435394647"
@@ -10642,8 +10666,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-08",
-      "views": 8201,
-      "viewsAt": "2026-12-02T21:35:49.049Z",
+      "views": 8212,
+      "viewsAt": "2026-12-07T21:56:29.592Z",
       "poster": "/images/shop/7694356518329683230.jpg",
       "productIds": [
         "1732417914267997102"
@@ -10655,7 +10679,7 @@
       "caption": "#fivefingershoes",
       "postedAt": "2026-10-08",
       "views": 2203,
-      "viewsAt": "2026-12-02T21:35:42.817Z",
+      "viewsAt": "2026-12-07T21:56:14.911Z",
       "poster": "/images/shop/7694326453902544159.jpg",
       "productIds": [
         "1732617829315874816"
@@ -10666,8 +10690,8 @@
       "pinned": false,
       "caption": "a top with a vintage twist ✨🪽 #cider #shopcider #falldealsforyou",
       "postedAt": "2026-10-08",
-      "views": 163700,
-      "viewsAt": "2026-12-02T21:35:41.836Z",
+      "views": 164000,
+      "viewsAt": "2026-12-07T21:56:11.435Z",
       "poster": "/images/shop/7694322843584056606.jpg",
       "productIds": [
         "1732519290210652247"
@@ -10679,7 +10703,7 @@
       "caption": "#pilatesoutfit of my dreams!",
       "postedAt": "2026-10-08",
       "views": 1220,
-      "viewsAt": "2026-12-02T21:35:42.908Z",
+      "viewsAt": "2026-12-07T21:56:14.859Z",
       "poster": "/images/shop/7694322294759476511.jpg",
       "productIds": [
         "1732437924571418647"
@@ -10691,7 +10715,7 @@
       "caption": "",
       "postedAt": "2026-10-08",
       "views": 2770,
-      "viewsAt": "2026-12-02T21:35:46.858Z",
+      "viewsAt": "2026-12-07T21:56:24.895Z",
       "poster": "/images/shop/7694322181634870558.jpg",
       "productIds": [
         "1732538050247431140"
@@ -10702,8 +10726,8 @@
       "pinned": false,
       "caption": "#skims #skimssweats",
       "postedAt": "2026-10-08",
-      "views": 1479,
-      "viewsAt": "2026-12-02T21:35:48.020Z",
+      "views": 1482,
+      "viewsAt": "2026-12-07T21:56:29.152Z",
       "poster": "/images/shop/7694321896166329631.jpg",
       "productIds": [
         "1732672633403118437"
@@ -10714,8 +10738,8 @@
       "pinned": false,
       "caption": "@SKIMS",
       "postedAt": "2026-10-08",
-      "views": 13900,
-      "viewsAt": "2026-12-02T21:35:47.710Z",
+      "views": 14300,
+      "viewsAt": "2026-12-07T21:56:25.277Z",
       "poster": "/images/shop/7694321548945018143.jpg",
       "productIds": [
         "1732672633403118437"
@@ -10726,8 +10750,8 @@
       "pinned": false,
       "caption": "SIZE UP!!! ✨👣 #fivefingershoes #fivetoeshoes #toeshoes",
       "postedAt": "2026-10-08",
-      "views": 813,
-      "viewsAt": "2026-12-02T21:35:45.010Z",
+      "views": 814,
+      "viewsAt": "2026-12-07T21:56:18.540Z",
       "poster": "/images/shop/7694321006718078239.jpg",
       "productIds": []
     },
@@ -10736,8 +10760,8 @@
       "pinned": false,
       "caption": "✨🩶 #skims #skimscottonfleece #sweats",
       "postedAt": "2026-10-08",
-      "views": 1046,
-      "viewsAt": "2026-12-02T21:35:46.306Z",
+      "views": 1049,
+      "viewsAt": "2026-12-07T21:56:22.064Z",
       "poster": "/images/shop/7694320097204129055.jpg",
       "productIds": [
         "1732672633403118437",
@@ -10750,7 +10774,7 @@
       "caption": "👣✨ #fivefingershoes #fivetoeshoes #toeshoes #barefootshoes",
       "postedAt": "2026-10-08",
       "views": 95400,
-      "viewsAt": "2026-12-02T21:35:47.784Z",
+      "viewsAt": "2026-12-07T21:56:26.002Z",
       "poster": "/images/shop/7694318559773691166.jpg",
       "productIds": [
         "1732617829315874816"
@@ -10761,8 +10785,8 @@
       "pinned": false,
       "caption": "",
       "postedAt": "2026-10-08",
-      "views": 1849,
-      "viewsAt": "2026-12-02T21:35:52.657Z",
+      "views": 1851,
+      "viewsAt": "2026-12-07T21:56:39.201Z",
       "poster": "/images/shop/7694313230465862942.jpg",
       "productIds": [
         "1731083194377737084"
@@ -10773,8 +10797,8 @@
       "pinned": false,
       "caption": "#alphalete #leggings #gymleggings",
       "postedAt": "2026-10-08",
-      "views": 11400,
-      "viewsAt": "2026-12-02T21:35:50.940Z",
+      "views": 11500,
+      "viewsAt": "2026-12-07T21:56:32.690Z",
       "poster": "/images/shop/7694297268299517215.jpg",
       "productIds": [
         "1732226727721407257"
@@ -10785,8 +10809,8 @@
       "pinned": false,
       "caption": "soo cute 🩰🤎 #activewearforwomen #pilatesoutfit #pilatesprincess",
       "postedAt": "2026-10-08",
-      "views": 24400,
-      "viewsAt": "2026-12-02T21:35:58.712Z",
+      "views": 24800,
+      "viewsAt": "2026-12-07T21:56:55.683Z",
       "poster": "/images/shop/7694142885280632094.jpg",
       "productIds": [
         "1732566593974407839"
@@ -10797,8 +10821,8 @@
       "pinned": false,
       "caption": "wearing a size xs ❤️‍🔥 #yeoreo #capriset #activewearforwomen",
       "postedAt": "2026-10-08",
-      "views": 16600,
-      "viewsAt": "2026-12-02T21:35:49.915Z",
+      "views": 16700,
+      "viewsAt": "2026-12-07T21:56:35.090Z",
       "poster": "/images/shop/7694139854019480862.jpg",
       "productIds": [
         "1732563365006840793"
@@ -10809,8 +10833,8 @@
       "pinned": false,
       "caption": "#edikted jeans are my current obsession ✨💘",
       "postedAt": "2026-10-08",
-      "views": 1809,
-      "viewsAt": "2026-12-02T21:35:52.861Z",
+      "views": 1934,
+      "viewsAt": "2026-12-07T21:56:42.286Z",
       "poster": "/images/shop/7694134413566725406.jpg",
       "productIds": [
         "1732423819606855842"
@@ -10821,8 +10845,8 @@
       "pinned": false,
       "caption": "wearing a size xs ❤️‍🔥 #yeoreo #capriset #activewearforwomen #butterysoft",
       "postedAt": "2026-10-08",
-      "views": 2664,
-      "viewsAt": "2026-12-02T21:35:55.010Z",
+      "views": 2665,
+      "viewsAt": "2026-12-07T21:56:45.717Z",
       "poster": "/images/shop/7694131679706778910.jpg",
       "productIds": [
         "1732563365006840793"
@@ -10870,7 +10894,7 @@
       "caption": "#bamboopajamas #cottonpajamas #cutepajamas",
       "postedAt": "2026-10-08",
       "views": 4135,
-      "viewsAt": "2026-12-02T21:35:57.796Z",
+      "viewsAt": "2026-12-07T21:56:51.584Z",
       "poster": "/images/shop/7694119464371031326.jpg",
       "productIds": [
         "1732538050247431140"
@@ -10881,8 +10905,8 @@
       "pinned": false,
       "caption": "🤎",
       "postedAt": "2026-10-08",
-      "views": 964,
-      "viewsAt": "2026-12-02T21:35:59.555Z",
+      "views": 974,
+      "viewsAt": "2026-12-07T21:56:55.506Z",
       "poster": "/images/shop/7694115706559892766.jpg",
       "productIds": [
         "1731989185428427274"
@@ -10893,8 +10917,8 @@
       "pinned": false,
       "caption": "5’7 size small 🩵#gymfit #gymromper #activewearforwomen",
       "postedAt": "2026-10-08",
-      "views": 1040,
-      "viewsAt": "2026-12-02T21:35:50.838Z",
+      "views": 1043,
+      "viewsAt": "2026-12-07T21:56:33.160Z",
       "poster": "/images/shop/7694113469536210206.jpg",
       "productIds": [
         "1732421130391031813"
@@ -10917,8 +10941,8 @@
       "pinned": false,
       "caption": "soo cute 🪽✨",
       "postedAt": "2026-10-08",
-      "views": 16800,
-      "viewsAt": "2026-12-02T21:35:50.841Z",
+      "views": 16900,
+      "viewsAt": "2026-12-07T21:56:33.685Z",
       "poster": "/images/shop/7694104084088900894.jpg",
       "productIds": [
         "1732519290210652247"
@@ -10953,8 +10977,8 @@
       "pinned": false,
       "caption": "obsessed with batwing tops rn 💘✨ #batwingtop #cutetops #falloutfits #falltops #lacetop",
       "postedAt": "2026-10-07",
-      "views": 264400,
-      "viewsAt": "2026-12-02T21:35:59.579Z",
+      "views": 279100,
+      "viewsAt": "2026-12-07T21:56:56.209Z",
       "poster": "/images/shop/7694053106576903454.jpg",
       "productIds": [
         "1732223289243832844"
@@ -15062,6 +15086,26 @@
   ],
   "catalog": [
     {
+      "id": "1732606342419157079",
+      "title": "Cider Knit V-Neck Button Front Bell Sleeve Midi Dress",
+      "url": "https://shop.tiktok.com/us/pdp/cider-knit-v-neck-button-front-bell-sleeve-midi-dress/1732606342419157079?source=anchor",
+      "image": "/images/shop/p-1732606342419157079.jpg",
+      "category": "Womenswear & Underwear",
+      "videoId": "7716594939047496991",
+      "handle": "partidaelena",
+      "firstSeen": "2026-11-07"
+    },
+    {
+      "id": "1732563365006840793",
+      "title": "YEOREO Women's 2-Piece Workout Set - Off-Shoulder Cute Top & Capris, Long Sleeve Tops Option, Outfits Inspo Matching Gym Apparel for Active Use",
+      "url": "https://shop.tiktok.com/us/pdp/sophie-off-shoulder-top-capri-leggings-set-y2k-style-breathable/1732563365006840793?source=anchor",
+      "image": "/images/shop/p-1732563365006840793.jpg",
+      "category": "Sports & Outdoor",
+      "videoId": "7716593698217217310",
+      "handle": "partidaelena",
+      "firstSeen": "2026-10-20"
+    },
+    {
       "id": "1732413125303374302",
       "title": "FDR Embroidered Script Letter Washed Zip-Up Hoodie, Women's High-Collar Big Hood Sweatshirt Eases Social Anxiety , Flattering Fit & Exclusive Y2K Streetwear Style for Casual Everyday Wear",
       "url": "https://shop.tiktok.com/us/pdp/fdr-embroidered-script-hoodie-y2k-streetwear-oversized-fit/1732413125303374302?source=anchor",
@@ -15070,16 +15114,6 @@
       "videoId": "7716355806236577037",
       "handle": "partidaelena",
       "firstSeen": "2026-10-20"
-    },
-    {
-      "id": "1732771941898227833",
-      "title": "【Christmas 】Hello Molly Your Temptation Faux Leather Mini Shorts Cute Winter Outfit Leggings For women",
-      "url": "https://shop.tiktok.com/us/pdp/hello-molly-faux-leather-mini-shorts-high-waisted-stretchy/1732771941898227833?source=anchor",
-      "image": "/images/shop/p-1732771941898227833.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7716322756408659231",
-      "handle": "partidaelena",
-      "firstSeen": "2026-12-05"
     },
     {
       "id": "1732078499521860337",
@@ -15092,8 +15126,18 @@
       "firstSeen": "2026-12-05"
     },
     {
+      "id": "1732771941898227833",
+      "title": "【Christmas 】Hello Molly Your Temptation Faux Leather Mini Shorts Cute Winter Outfit Leggings For women",
+      "url": "https://shop.tiktok.com/us/pdp/hello-molly-faux-leather-mini-shorts-high-waisted-stretchy/1732771941898227833?source=anchor",
+      "image": "/images/shop/p-1732771941898227833.jpg",
+      "category": "Womenswear & Underwear",
+      "videoId": "7716322756408659231",
+      "handle": "partidaelena",
+      "firstSeen": "2026-12-05"
+    },
+    {
       "id": "1732802282783084588",
-      "title": "YeeZaa Leopard Print Coats 2026 Animal Print Faux Fur Trim Funnel Neck Coats for Women Trendy Faux Fur Cuff Jacket, Retro Charlotte Simone Style Warm Winter Outerwear#Christmas Outfits #Holiday Haul",
+      "title": "YeeZaa Leopard Print Coats 2026 Animal Print Faux Fur Trim Funnel Neck Coats for Women Trendy Faux Fur Cuff Jacket, Retro Charlotte Simone Style Warm Winter Outerwear#Christmas Outfits #Holiday HaulChristmas Outfits Holiday Haul",
       "url": "https://shop.tiktok.com/us/pdp/yeezaa-black-friday-animal-print-faux-fur-coat-for-women/1732802282783084588?source=anchor",
       "image": "/images/shop/p-1732802282783084588.jpg",
       "category": "Womenswear & Underwear",
@@ -15122,20 +15166,20 @@
       "firstSeen": "2026-11-11"
     },
     {
-      "id": "1732417914267997102",
-      "title": "YEOREO Ease Women Off Shoulder Long Sleeve Shirts Double Lined Basic Top Under Shirt Y2K Going Out Tops",
-      "url": "https://shop.tiktok.com/us/pdp/yeoreo-sophie-buttery-soft-off-shoulder-top-y2k-chic/1732417914267997102?source=anchor",
-      "image": "/images/shop/p-1732417914267997102.jpg",
+      "id": "1732520381181891545",
+      "title": "YEOREO Women's 2-Piece Minimalist Off-Shoulder Chic Top & Solid Color Straight Leg Set - Casual Summer Outfits Inspo, Feminine Items, Trending Clothes, Cute Tops, Gifts for Women, Sports Clothing Set,christmas wishlist inspo",
+      "url": "https://shop.tiktok.com/us/pdp/yeoreo-sophie-matching-set-off-shoulder-top-straight-leg-pants-soft-nylon-spandex-blend-gym-to-street-versatility-fit-up-to-20-off/1732520381181891545?source=anchor",
+      "image": "/images/shop/p-1732520381181891545.jpg",
       "category": "Sports & Outdoor",
       "videoId": "7716030792366820622",
       "handle": "partidaelena",
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732520381181891545",
-      "title": "YEOREO Women's 2-Piece Minimalist Off-Shoulder Chic Top & Solid Color Straight Leg Set - Casual Summer Outfits Inspo, Feminine Items, Trending Clothes, Cute Tops, Gifts for Women, Sports Clothing Set,christmas wishlist inspo",
-      "url": "https://shop.tiktok.com/us/pdp/yeoreo-sophie-matching-set-off-shoulder-top-straight-leg-pants-soft-nylon-spandex-blend-gym-to-street-versatility-fit-up-to-20-off/1732520381181891545?source=anchor",
-      "image": "/images/shop/p-1732520381181891545.jpg",
+      "id": "1732417914267997102",
+      "title": "YEOREO Ease Women Off Shoulder Long Sleeve Shirts Double Lined Basic Top Under Shirt Y2K Going Out Tops",
+      "url": "https://shop.tiktok.com/us/pdp/yeoreo-sophie-buttery-soft-off-shoulder-top-y2k-chic/1732417914267997102?source=anchor",
+      "image": "/images/shop/p-1732417914267997102.jpg",
       "category": "Sports & Outdoor",
       "videoId": "7716030792366820622",
       "handle": "partidaelena",
@@ -15182,16 +15226,6 @@
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732636616900645882",
-      "title": "[NEW] OxyShred Energy Pre Workout Gummies  | On-The-Go Energy Chews | Zero Added Sugar | L-Carnitine & Natural Caffeine | Energy & Focus Support Anytime",
-      "url": "https://shop.tiktok.com/us/pdp/oxyshred-energy-pre-workout-gummies-80ct-vegan-friendly/1732636616900645882?source=anchor",
-      "image": "/images/shop/p-1732636616900645882.jpg",
-      "category": "Health",
-      "videoId": "7715640854316207390",
-      "handle": "partidaelena",
-      "firstSeen": "2026-11-11"
-    },
-    {
       "id": "1731583541326877690",
       "title": "OxyShred Energy Gummies - Energy Boost & Focus Support On the Go - 100mg Natural Caffeine + L-Carnitine - Zero Added Sugar, Vegan & Gelatin-Free - Energy Chews for Adults",
       "url": "https://shop.tiktok.com/us/pdp/ehplabs-oxyshred-gummies-120ct-vegan-no-added-sugar/1731583541326877690?source=anchor",
@@ -15202,80 +15236,20 @@
       "firstSeen": "2026-10-23"
     },
     {
-      "id": "1732503419256279801",
-      "title": "Athlefit Women's Minimalist Adjustable Mary Jane Ballet Flats - Velcro Straps, Platform Round Toe, Perforated Upper, Breathable Sole, Flat Heel, All-Seasons Elegant Dressy Women's Shoes for Office, Casual Wear - Female Shoes",
-      "url": "https://shop.tiktok.com/us/pdp/athlefit-womens-mary-jane-flats-adjustable-comfortable/1732503419256279801?source=anchor",
-      "image": "/images/shop/p-1732503419256279801.jpg",
-      "category": "Shoes",
-      "videoId": "7715616049218981134",
+      "id": "1732636616900645882",
+      "title": "[NEW] OxyShred Energy Pre Workout Gummies  | On-The-Go Energy Chews | Zero Added Sugar | L-Carnitine & Natural Caffeine | Energy & Focus Support Anytime",
+      "url": "https://shop.tiktok.com/us/pdp/oxyshred-energy-pre-workout-gummies-80ct-vegan-friendly/1732636616900645882?source=anchor",
+      "image": "/images/shop/p-1732636616900645882.jpg",
+      "category": "Health",
+      "videoId": "7715640854316207390",
       "handle": "partidaelena",
-      "firstSeen": "2026-12-05"
+      "firstSeen": "2026-11-11"
     },
     {
-      "id": "1729461009794700193",
-      "title": "DREAME D30 Ultra & D30 Ultra CE Cordless Robot Vacuum Cleaner and Mop Combo, 25000Pa Suction, All-in-1 Base Station with 100-Day Auto-Empty, MopExtend Edge Cleaning Tech, Smart Anti-Collision, App Control, Automatic Recharge, White,thanksgiving",
-      "url": "https://shop.tiktok.com/us/pdp/robot-vacuum-and-mop-combo-by-dreametech-l10s-ultra-with-5300pa-suction/1729461009794700193?source=anchor",
-      "image": "/images/shop/p-1729461009794700193.jpg",
-      "category": "Household Appliances",
-      "videoId": "7715616049218981134",
-      "handle": "partidaelena",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "1732788851144233712",
-      "title": "Tiger Panther Cropped Zip Hoodie",
-      "url": "https://shop.tiktok.com/us/pdp/tiger-panther-cropped-zip-hoodie-by-ed-hardy-soft-cotton-poly-blend/1732788851144233712?source=anchor",
-      "image": "/images/shop/p-1732788851144233712.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7715616049218981134",
-      "handle": "partidaelena",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "1732452717105812475",
-      "title": "Yimoon  Oversized Rollneck Sweater Womens Casual Cable Knit Long Sleeve Chunky Pullover Sweater Fall Winter Knitwear",
-      "url": "https://shop.tiktok.com/us/pdp/1732452717105812475?source=anchor",
-      "image": "/images/shop/p-1732452717105812475.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7715616049218981134",
-      "handle": "partidaelena",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "1732522136664641969",
-      "title": "[Beauty of Joseon Official] Dark Spot Care Rice Duo (Glow Deep Serum + Dynasty Cream) - Facial Serum and Moisturizer Set for Uneven Skin Tone",
-      "url": "https://shop.tiktok.com/us/pdp/dark-spot-care-rice-duo-glow-deep-serum-dynasty-cream/1732522136664641969?source=anchor",
-      "image": "/images/shop/p-1732522136664641969.jpg",
-      "category": "Beauty & Personal Care",
-      "videoId": "7715616049218981134",
-      "handle": "partidaelena",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "1731468041024738009",
-      "title": "April Satin Pant",
-      "url": "https://shop.tiktok.com/us/pdp/april-satin-pant-elegant-soft-drape-mid-rise-or-low-rise-fit/1731468041024738009?source=anchor",
-      "image": "/images/shop/p-1731468041024738009.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7715616049218981134",
-      "handle": "partidaelena",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "1732788840653230832",
-      "title": "Tiger Panther Skull Sweatpant",
-      "url": "https://shop.tiktok.com/us/pdp/tiger-panther-skull-sweatpant-by-ed-hardy-soft-cotton-poly-blend/1732788840653230832?source=anchor",
-      "image": "/images/shop/p-1732788840653230832.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7715616049218981134",
-      "handle": "partidaelena",
-      "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "1729538549440745881",
-      "title": "Kenra Platinum Blow-Dry Spray | Time-Saving Heat Protectant | Detangles, Smooths, and Softens | Eliminates Frizz & Resists Humidity | Medium To Coarse Hair",
-      "url": "https://shop.tiktok.com/us/pdp/blow-dry-spray-6-8oz-by-kenra-professional-heat-protectant-frizz-control/1729538549440745881?source=anchor",
-      "image": "/images/shop/p-1729538549440745881.jpg",
+      "id": "1729918799211565696",
+      "title": "Sacred Santal - Sensorial Body Wash",
+      "url": "https://shop.tiktok.com/us/pdp/sacred-santal-luxurious-oil-infused-body-wash-490-ml/1729918799211565696?source=anchor",
+      "image": "/images/shop/p-1729918799211565696.jpg",
       "category": "Beauty & Personal Care",
       "videoId": "7715616049218981134",
       "handle": "partidaelena",
@@ -15292,11 +15266,81 @@
       "firstSeen": "2026-12-05"
     },
     {
-      "id": "1729918799211565696",
-      "title": "Sacred Santal - Sensorial Body Wash",
-      "url": "https://shop.tiktok.com/us/pdp/sacred-santal-luxurious-oil-infused-body-wash-490-ml/1729918799211565696?source=anchor",
-      "image": "/images/shop/p-1729918799211565696.jpg",
+      "id": "1729538549440745881",
+      "title": "Kenra Platinum Blow-Dry Spray | Time-Saving Heat Protectant | Detangles, Smooths, and Softens | Eliminates Frizz & Resists Humidity | Medium To Coarse Hair",
+      "url": "https://shop.tiktok.com/us/pdp/blow-dry-spray-6-8oz-by-kenra-professional-heat-protectant-frizz-control/1729538549440745881?source=anchor",
+      "image": "/images/shop/p-1729538549440745881.jpg",
       "category": "Beauty & Personal Care",
+      "videoId": "7715616049218981134",
+      "handle": "partidaelena",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "1732788840653230832",
+      "title": "Tiger Panther Skull Sweatpant",
+      "url": "https://shop.tiktok.com/us/pdp/tiger-panther-skull-sweatpant-by-ed-hardy-soft-cotton-poly-blend/1732788840653230832?source=anchor",
+      "image": "/images/shop/p-1732788840653230832.jpg",
+      "category": "Womenswear & Underwear",
+      "videoId": "7715616049218981134",
+      "handle": "partidaelena",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "1731468041024738009",
+      "title": "April Satin Pant",
+      "url": "https://shop.tiktok.com/us/pdp/april-satin-pant-elegant-soft-drape-mid-rise-or-low-rise-fit/1731468041024738009?source=anchor",
+      "image": "/images/shop/p-1731468041024738009.jpg",
+      "category": "Womenswear & Underwear",
+      "videoId": "7715616049218981134",
+      "handle": "partidaelena",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "1732522136664641969",
+      "title": "[Beauty of Joseon Official] Dark Spot Care Rice Duo (Glow Deep Serum + Dynasty Cream) - Facial Serum and Moisturizer Set for Uneven Skin Tone",
+      "url": "https://shop.tiktok.com/us/pdp/dark-spot-care-rice-duo-glow-deep-serum-dynasty-cream/1732522136664641969?source=anchor",
+      "image": "/images/shop/p-1732522136664641969.jpg",
+      "category": "Beauty & Personal Care",
+      "videoId": "7715616049218981134",
+      "handle": "partidaelena",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "1732452717105812475",
+      "title": "Yimoon  Oversized Rollneck Sweater Womens Casual Cable Knit Long Sleeve Chunky Pullover Sweater Fall Winter Knitwear",
+      "url": "https://shop.tiktok.com/us/pdp/1732452717105812475?source=anchor",
+      "image": "/images/shop/p-1732452717105812475.jpg",
+      "category": "Womenswear & Underwear",
+      "videoId": "7715616049218981134",
+      "handle": "partidaelena",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "1732788851144233712",
+      "title": "Tiger Panther Cropped Zip Hoodie",
+      "url": "https://shop.tiktok.com/us/pdp/tiger-panther-cropped-zip-hoodie-by-ed-hardy-soft-cotton-poly-blend/1732788851144233712?source=anchor",
+      "image": "/images/shop/p-1732788851144233712.jpg",
+      "category": "Womenswear & Underwear",
+      "videoId": "7715616049218981134",
+      "handle": "partidaelena",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "1729461009794700193",
+      "title": "DREAME D30 Ultra & D30 Ultra CE Cordless Robot Vacuum Cleaner and Mop Combo, 25000Pa Suction, All-in-1 Base Station with 100-Day Auto-Empty, MopExtend Edge Cleaning Tech, Smart Anti-Collision, App Control, Automatic Recharge, White,thanksgiving",
+      "url": "https://shop.tiktok.com/us/pdp/robot-vacuum-and-mop-combo-by-dreametech-l10s-ultra-with-5300pa-suction/1729461009794700193?source=anchor",
+      "image": "/images/shop/p-1729461009794700193.jpg",
+      "category": "Household Appliances",
+      "videoId": "7715616049218981134",
+      "handle": "partidaelena",
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "1732503419256279801",
+      "title": "Athlefit Women's Minimalist Adjustable Mary Jane Ballet Flats - Velcro Straps, Platform Round Toe, Perforated Upper, Breathable Sole, Flat Heel, All-Seasons Elegant Dressy Women's Shoes for Office, Casual Wear - Female Shoes",
+      "url": "https://shop.tiktok.com/us/pdp/athlefit-womens-mary-jane-flats-adjustable-comfortable/1732503419256279801?source=anchor",
+      "image": "/images/shop/p-1732503419256279801.jpg",
+      "category": "Shoes",
       "videoId": "7715616049218981134",
       "handle": "partidaelena",
       "firstSeen": "2026-12-05"
@@ -15320,16 +15364,6 @@
       "videoId": "7715595077107633438",
       "handle": "partidaelena",
       "firstSeen": "2026-12-05"
-    },
-    {
-      "id": "1732563365006840793",
-      "title": "YEOREO Women's 2-Piece Workout Set - Off-Shoulder Cute Top & Capris, Long Sleeve Tops Option, Outfits Inspo Matching Gym Apparel for Active Use",
-      "url": "https://shop.tiktok.com/us/pdp/sophie-off-shoulder-top-capri-leggings-set-y2k-style-breathable/1732563365006840793?source=anchor",
-      "image": "/images/shop/p-1732563365006840793.jpg",
-      "category": "Sports & Outdoor",
-      "videoId": "7715593956666494239",
-      "handle": "partidaelena",
-      "firstSeen": "2026-10-20"
     },
     {
       "id": "1732068087703311321",
@@ -15522,16 +15556,6 @@
       "firstSeen": "2026-12-01"
     },
     {
-      "id": "1732606342419157079",
-      "title": "Cider Knit V-Neck Button Front Bell Sleeve Midi Dress",
-      "url": "https://shop.tiktok.com/us/pdp/cider-knit-v-neck-button-front-bell-sleeve-midi-dress/1732606342419157079?source=anchor",
-      "image": "/images/shop/p-1732606342419157079.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7713843328407588127",
-      "handle": "partidaelena",
-      "firstSeen": "2026-11-07"
-    },
-    {
       "id": "1732421130391031813",
       "title": "【CYBER MONDAY】DEEFY Women's Sculpting Sports Jumpsuit, Impact Short-Sleeve 1-Piece Fitted Bodysuit, Waist Shapewear Gym Clothes Women, Stretch Athletic Fitness Sport Outfits for Yoga, Pilates",
       "url": "https://shop.tiktok.com/us/pdp/deefy-womens-seamless-workout-unitard-tummy-control-yoga-romper/1732421130391031813?source=anchor",
@@ -15552,16 +15576,6 @@
       "firstSeen": "2026-11-28"
     },
     {
-      "id": "1730867941923722234",
-      "title": "OxyShred Ultra Pre-Workout Energy Powder, 33 Serves - Energy Boost & Focus Support - 150mg Caffeine - Zero Sugar, Vegan & Gluten-Free - Pre-Workout Drink for Adults",
-      "url": "https://shop.tiktok.com/us/pdp/oxyshred-pre-workout-powder-by-ehplabs-33-serves-vegan-gluten-free/1730867941923722234?source=anchor",
-      "image": "/images/shop/p-1730867941923722234.jpg",
-      "category": "Health",
-      "videoId": "7713804558962625823",
-      "handle": "partidaelena",
-      "firstSeen": "2026-11-29"
-    },
-    {
       "id": "1732749183816537082",
       "title": "EHPlabs OxyShred No Scoop Stack – Energy Gummies + Creatine Gummies | Chewable Energy & Strength Support",
       "url": "https://shop.tiktok.com/us/pdp/ehplabs-oxyshred-no-scoop-stack-energy-creatine-gummies/1732749183816537082?source=anchor",
@@ -15570,6 +15584,16 @@
       "videoId": "7713804558962625823",
       "handle": "partidaelena",
       "firstSeen": "2026-10-22"
+    },
+    {
+      "id": "1730867941923722234",
+      "title": "OxyShred Ultra Pre-Workout Energy Powder, 33 Serves - Energy Boost & Focus Support - 150mg Caffeine - Zero Sugar, Vegan & Gluten-Free - Pre-Workout Drink for Adults",
+      "url": "https://shop.tiktok.com/us/pdp/oxyshred-pre-workout-powder-by-ehplabs-33-serves-vegan-gluten-free/1730867941923722234?source=anchor",
+      "image": "/images/shop/p-1730867941923722234.jpg",
+      "category": "Health",
+      "videoId": "7713804558962625823",
+      "handle": "partidaelena",
+      "firstSeen": "2026-11-29"
     },
     {
       "id": "1732801771377234347",
@@ -15702,20 +15726,20 @@
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732754028034953378",
-      "title": "Edikted Star Graphic Sweatpants",
-      "url": "https://shop.tiktok.com/us/pdp/edikted-star-graphic-sweatpants-elastic-waist-polyester-blend/1732754028034953378?source=anchor",
-      "image": "/images/shop/p-1732754028034953378.jpg",
+      "id": "1732754032272642210",
+      "title": "Edikted Star Hoodie",
+      "url": "https://shop.tiktok.com/us/pdp/edikted-star-hoodie-graphic-text-design-matching-set-soft-blend/1732754032272642210?source=anchor",
+      "image": "/images/shop/p-1732754032272642210.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7712947207481150751",
       "handle": "partidaelena",
       "firstSeen": "2026-11-17"
     },
     {
-      "id": "1732754032272642210",
-      "title": "Edikted Star Hoodie",
-      "url": "https://shop.tiktok.com/us/pdp/edikted-star-hoodie-graphic-text-design-matching-set-soft-blend/1732754032272642210?source=anchor",
-      "image": "/images/shop/p-1732754032272642210.jpg",
+      "id": "1732754028034953378",
+      "title": "Edikted Star Graphic Sweatpants",
+      "url": "https://shop.tiktok.com/us/pdp/edikted-star-graphic-sweatpants-elastic-waist-polyester-blend/1732754028034953378?source=anchor",
+      "image": "/images/shop/p-1732754028034953378.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7712947207481150751",
       "handle": "partidaelena",
@@ -15782,16 +15806,6 @@
       "firstSeen": "2026-11-27"
     },
     {
-      "id": "1732616619103064083",
-      "title": "Women's Timber Meadow MTR Fleece Full Zip",
-      "url": "https://shop.tiktok.com/us/pdp/womens-timber-meadow-mtr-fleece-full-zip-warm-waterproof/1732616619103064083?source=anchor",
-      "image": "/images/shop/p-1732616619103064083.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7712577549963971870",
-      "handle": "partidaelena",
-      "firstSeen": "2026-10-20"
-    },
-    {
       "id": "1732616011361390611",
       "title": "Men's Timber Crest MTR Fleece Quarter Zip",
       "url": "https://shop.tiktok.com/us/pdp/mens-timber-crest-mtr-fleece-quarter-zip-warm-waterproof/1732616011361390611?source=anchor",
@@ -15800,6 +15814,16 @@
       "videoId": "7712577549963971870",
       "handle": "partidaelena",
       "firstSeen": "2026-11-12"
+    },
+    {
+      "id": "1732616619103064083",
+      "title": "Women's Timber Meadow MTR Fleece Full Zip",
+      "url": "https://shop.tiktok.com/us/pdp/womens-timber-meadow-mtr-fleece-full-zip-warm-waterproof/1732616619103064083?source=anchor",
+      "image": "/images/shop/p-1732616619103064083.jpg",
+      "category": "Womenswear & Underwear",
+      "videoId": "7712577549963971870",
+      "handle": "partidaelena",
+      "firstSeen": "2026-10-20"
     },
     {
       "id": "1732504428547641957",
@@ -15832,20 +15856,20 @@
       "firstSeen": "2026-11-24"
     },
     {
-      "id": "1731797224190021759",
-      "title": "BLARE TRACKPANT - PLUM",
-      "url": "https://shop.tiktok.com/us/pdp/blare-track-pant-plum-color-womens-high-waisted-stretch-fit/1731797224190021759?source=anchor",
-      "image": "/images/shop/p-1731797224190021759.jpg",
+      "id": "1731797191755927679",
+      "title": "BLARE HOODIE - PLUM",
+      "url": "https://shop.tiktok.com/us/pdp/blare-plum-color-womens-bodycon-zipper-hoodie-stretch-fit/1731797191755927679?source=anchor",
+      "image": "/images/shop/p-1731797191755927679.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7712274069713931551",
       "handle": "partidaelena",
       "firstSeen": "2026-11-17"
     },
     {
-      "id": "1731797191755927679",
-      "title": "BLARE HOODIE - PLUM",
-      "url": "https://shop.tiktok.com/us/pdp/blare-plum-color-womens-bodycon-zipper-hoodie-stretch-fit/1731797191755927679?source=anchor",
-      "image": "/images/shop/p-1731797191755927679.jpg",
+      "id": "1731797224190021759",
+      "title": "BLARE TRACKPANT - PLUM",
+      "url": "https://shop.tiktok.com/us/pdp/blare-track-pant-plum-color-womens-high-waisted-stretch-fit/1731797224190021759?source=anchor",
+      "image": "/images/shop/p-1731797224190021759.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7712274069713931551",
       "handle": "partidaelena",
@@ -16362,20 +16386,20 @@
       "firstSeen": "2026-11-10"
     },
     {
-      "id": "1732664762434360314",
-      "title": "EHPlabs OxyShred Everyday Essentials Stack | Energy + Focus + Creatine Support | Energy Gummies, Creatine Fizz Stix & Energy Drink",
-      "url": "https://shop.tiktok.com/us/pdp/ehplabs-oxyshred-gummies-120ct-vegan-energy-boosters/1732664762434360314?source=anchor",
-      "image": "/images/shop/p-1732664762434360314.jpg",
+      "id": "1731868759066711034",
+      "title": "OxyShred Energy Gummies Twin Pack, 2 x 120 Count - Energy Boost & Focus Support On the Go - Natural Caffeine + L-Carnitine - Zero Added Sugar, Vegan & Gelatin-Free",
+      "url": "https://shop.tiktok.com/us/pdp/oxyshred-gummies-twin-pack-vegan-sugar-free-energy-boost/1731868759066711034?source=anchor",
+      "image": "/images/shop/p-1731868759066711034.jpg",
       "category": "Health",
       "videoId": "7707024776706952478",
       "handle": "partidaelena",
       "firstSeen": "2026-11-11"
     },
     {
-      "id": "1731868759066711034",
-      "title": "OxyShred Energy Gummies Twin Pack, 2 x 120 Count - Energy Boost & Focus Support On the Go - Natural Caffeine + L-Carnitine - Zero Added Sugar, Vegan & Gelatin-Free",
-      "url": "https://shop.tiktok.com/us/pdp/oxyshred-gummies-twin-pack-vegan-sugar-free-energy-boost/1731868759066711034?source=anchor",
-      "image": "/images/shop/p-1731868759066711034.jpg",
+      "id": "1732664762434360314",
+      "title": "EHPlabs OxyShred Everyday Essentials Stack | Energy + Focus + Creatine Support | Energy Gummies, Creatine Fizz Stix & Energy Drink",
+      "url": "https://shop.tiktok.com/us/pdp/ehplabs-oxyshred-gummies-120ct-vegan-energy-boosters/1732664762434360314?source=anchor",
+      "image": "/images/shop/p-1732664762434360314.jpg",
       "category": "Health",
       "videoId": "7707024776706952478",
       "handle": "partidaelena",
@@ -16432,20 +16456,20 @@
       "firstSeen": "2026-11-10"
     },
     {
-      "id": "1732627180768760487",
-      "title": "Old Navy Women's Performance Fleece Funnel Neck Pullover",
-      "url": "https://shop.tiktok.com/us/pdp/old-navy-womens-performance-fleece-funnel-neck-pullover/1732627180768760487?source=anchor",
-      "image": "/images/shop/p-1732627180768760487.jpg",
+      "id": "1732546959852802727",
+      "title": "Old Navy Women's Low-Rise Loose Jeans",
+      "url": "https://shop.tiktok.com/us/pdp/old-navy-loose-jeans-for-women-low-rise-fit-relaxed-style/1732546959852802727?source=anchor",
+      "image": "/images/shop/p-1732546959852802727.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7706612331186228510",
       "handle": "partidaelena",
       "firstSeen": "2026-11-10"
     },
     {
-      "id": "1732546959852802727",
-      "title": "Old Navy Women's Low-Rise Loose Jeans",
-      "url": "https://shop.tiktok.com/us/pdp/old-navy-loose-jeans-for-women-low-rise-fit-relaxed-style/1732546959852802727?source=anchor",
-      "image": "/images/shop/p-1732546959852802727.jpg",
+      "id": "1732627180768760487",
+      "title": "Old Navy Women's Performance Fleece Funnel Neck Pullover",
+      "url": "https://shop.tiktok.com/us/pdp/old-navy-womens-performance-fleece-funnel-neck-pullover/1732627180768760487?source=anchor",
+      "image": "/images/shop/p-1732627180768760487.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7706612331186228510",
       "handle": "partidaelena",
@@ -16582,20 +16606,20 @@
       "firstSeen": "2026-11-08"
     },
     {
-      "id": "1732245871938212267",
-      "title": "VICE JEAN / BLUE CREST",
-      "url": "https://shop.tiktok.com/us/pdp/vice-jean-blue-crest-by-revice-viral-low-rise-denim/1732245871938212267?source=anchor",
-      "image": "/images/shop/p-1732245871938212267.jpg",
+      "id": "1732323078195876267",
+      "title": "WESTSIDE TANK / MEMPHIS BLACK",
+      "url": "https://shop.tiktok.com/us/pdp/westside-tank-memphis-black-comfortable-cotton-rib-tank/1732323078195876267?source=anchor",
+      "image": "/images/shop/p-1732323078195876267.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7705873405651799326",
       "handle": "partidaelena",
       "firstSeen": "2026-11-07"
     },
     {
-      "id": "1732323078195876267",
-      "title": "WESTSIDE TANK / MEMPHIS BLACK",
-      "url": "https://shop.tiktok.com/us/pdp/westside-tank-memphis-black-comfortable-cotton-rib-tank/1732323078195876267?source=anchor",
-      "image": "/images/shop/p-1732323078195876267.jpg",
+      "id": "1732245871938212267",
+      "title": "VICE JEAN / BLUE CREST",
+      "url": "https://shop.tiktok.com/us/pdp/vice-jean-blue-crest-by-revice-viral-low-rise-denim/1732245871938212267?source=anchor",
+      "image": "/images/shop/p-1732245871938212267.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7705873405651799326",
       "handle": "partidaelena",
@@ -16652,16 +16676,6 @@
       "firstSeen": "2026-11-07"
     },
     {
-      "id": "1732741902085689674",
-      "title": "GYMER FLX Layered Halter Bra Colorblock Sports Bra Women Cropped Workout Bra Two Tone Yoga Bra Gym Fitness Activewear Strappy Athletic Bra Scoop Neck Pilates Training Top Contrast Sports Bra",
-      "url": "https://shop.tiktok.com/us/pdp/gymer-flx-colorblock-sports-bra-adjustable-straps-shock-absorbent/1732741902085689674?source=anchor",
-      "image": "/images/shop/p-1732741902085689674.jpg",
-      "category": "Sports & Outdoor",
-      "videoId": "7705443903473814814",
-      "handle": "partidaelena",
-      "firstSeen": "2026-11-05"
-    },
-    {
       "id": "1732466158386123082",
       "title": "GYMER High Waisted Capri Leggings Straight Waistband Capri Leggings Women Yoga Pants Casual Athletic Lounge Activewear Womenswear",
       "url": "https://shop.tiktok.com/us/pdp/gymer-softmotion-high-waisted-capri-leggings-tummy-control/1732466158386123082?source=anchor",
@@ -16670,6 +16684,16 @@
       "videoId": "7705443903473814814",
       "handle": "partidaelena",
       "firstSeen": "2026-10-20"
+    },
+    {
+      "id": "1732741902085689674",
+      "title": "GYMER FLX Layered Halter Bra Colorblock Sports Bra Women Cropped Workout Bra Two Tone Yoga Bra Gym Fitness Activewear Strappy Athletic Bra Scoop Neck Pilates Training Top Contrast Sports Bra",
+      "url": "https://shop.tiktok.com/us/pdp/gymer-flx-colorblock-sports-bra-adjustable-straps-shock-absorbent/1732741902085689674?source=anchor",
+      "image": "/images/shop/p-1732741902085689674.jpg",
+      "category": "Sports & Outdoor",
+      "videoId": "7705443903473814814",
+      "handle": "partidaelena",
+      "firstSeen": "2026-11-05"
     },
     {
       "id": "1729496441092019287",
@@ -16762,21 +16786,21 @@
       "firstSeen": "2026-10-24"
     },
     {
-      "id": "1732664797717172554",
-      "title": "GYMER Fold Over Straight Leg Pants Origin Fold Over Wide Leg Pants Women Foldover Waist Yoga Trousers High Waisted Straight Leg Lounge Pants Stretchy Casual Activewear Pilates Gym Workout Trousers Everyday Wide Leg Bottoms",
-      "url": "https://shop.tiktok.com/us/pdp/gymer-softmotion-fold-over-wide-leg-pants-stretchy-comfortable/1732664797717172554?source=anchor",
-      "image": "/images/shop/p-1732664797717172554.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7705135541934689567",
-      "handle": "partidaelena",
-      "firstSeen": "2026-11-06"
-    },
-    {
       "id": "1732742424123183434",
       "title": "GYMER FLX Halter Bra Women Workout Sports Bra Padded Open Back Yoga Bra Gym Top Strappy Halter Neck Activewear Tank Top Fitness Bra Pilates Running Exercise Crop Top",
       "url": "https://shop.tiktok.com/us/pdp/gymer-flx-halter-bra-adjustable-strap-soft-matte-finish/1732742424123183434?source=anchor",
       "image": "/images/shop/p-1732742424123183434.jpg",
       "category": "Sports & Outdoor",
+      "videoId": "7705135541934689567",
+      "handle": "partidaelena",
+      "firstSeen": "2026-11-06"
+    },
+    {
+      "id": "1732664797717172554",
+      "title": "GYMER Fold Over Straight Leg Pants Origin Fold Over Wide Leg Pants Women Foldover Waist Yoga Trousers High Waisted Straight Leg Lounge Pants Stretchy Casual Activewear Pilates Gym Workout Trousers Everyday Wide Leg Bottoms",
+      "url": "https://shop.tiktok.com/us/pdp/gymer-softmotion-fold-over-wide-leg-pants-stretchy-comfortable/1732664797717172554?source=anchor",
+      "image": "/images/shop/p-1732664797717172554.jpg",
+      "category": "Womenswear & Underwear",
       "videoId": "7705135541934689567",
       "handle": "partidaelena",
       "firstSeen": "2026-11-06"
@@ -16802,14 +16826,14 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "1732738239521133413",
-      "title": "SKIMS SWEATER KNIT CABLE SOCK",
-      "url": "https://shop.tiktok.com/us/pdp/skims-winter-ready-cable-knit-sock-textured-relaxed-look/1732738239521133413?source=anchor",
-      "image": "/images/shop/p-1732738239521133413.jpg",
+      "id": "1732738196526568293",
+      "title": "SKIMS SWEATER KNIT CABLE ZIP UP HOODIE",
+      "url": "https://shop.tiktok.com/us/pdp/skims-sweater-knit-cable-zip-up-hoodie-fitted-versatile/1732738196526568293?source=anchor",
+      "image": "/images/shop/p-1732738196526568293.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7704909150471441694",
       "handle": "partidaelena",
-      "firstSeen": "2026-11-03"
+      "firstSeen": "2026-10-23"
     },
     {
       "id": "1732738192566621029",
@@ -16822,14 +16846,14 @@
       "firstSeen": "2026-10-31"
     },
     {
-      "id": "1732738196526568293",
-      "title": "SKIMS SWEATER KNIT CABLE ZIP UP HOODIE",
-      "url": "https://shop.tiktok.com/us/pdp/skims-sweater-knit-cable-zip-up-hoodie-fitted-versatile/1732738196526568293?source=anchor",
-      "image": "/images/shop/p-1732738196526568293.jpg",
+      "id": "1732738239521133413",
+      "title": "SKIMS SWEATER KNIT CABLE SOCK",
+      "url": "https://shop.tiktok.com/us/pdp/skims-winter-ready-cable-knit-sock-textured-relaxed-look/1732738239521133413?source=anchor",
+      "image": "/images/shop/p-1732738239521133413.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7704909150471441694",
       "handle": "partidaelena",
-      "firstSeen": "2026-10-23"
+      "firstSeen": "2026-11-03"
     },
     {
       "id": "1732716859950338761",
@@ -16932,20 +16956,20 @@
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "1732481949878882466",
-      "title": "Angel Energy Sequin Hoodie",
-      "url": "https://shop.tiktok.com/us/pdp/angel-energy-sequin-hoodie-cotton-polyester-size-s/1732481949878882466?source=anchor",
-      "image": "/images/shop/p-1732481949878882466.jpg",
+      "id": "1732481955875360930",
+      "title": "Angel Energy Sequin Foldover Pants",
+      "url": "https://shop.tiktok.com/us/pdp/angel-energy-sequin-foldover-pants-wide-leg-fit-cotton-spandex/1732481955875360930?source=anchor",
+      "image": "/images/shop/p-1732481955875360930.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7704454984166935838",
       "handle": "partidaelena",
       "firstSeen": "2026-11-05"
     },
     {
-      "id": "1732481955875360930",
-      "title": "Angel Energy Sequin Foldover Pants",
-      "url": "https://shop.tiktok.com/us/pdp/angel-energy-sequin-foldover-pants-wide-leg-fit-cotton-spandex/1732481955875360930?source=anchor",
-      "image": "/images/shop/p-1732481955875360930.jpg",
+      "id": "1732481949878882466",
+      "title": "Angel Energy Sequin Hoodie",
+      "url": "https://shop.tiktok.com/us/pdp/angel-energy-sequin-hoodie-cotton-polyester-size-s/1732481949878882466?source=anchor",
+      "image": "/images/shop/p-1732481949878882466.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7704454984166935838",
       "handle": "partidaelena",
@@ -17152,16 +17176,6 @@
       "firstSeen": "2026-11-03"
     },
     {
-      "id": "1732713527293875194",
-      "title": "[LIMITED EDITION] OxyShred Ultra Concentration Grape Freeze 60 Serve Pre Workout Dietary Supplement | Energy Boosting Product For Healthy Lifestyle Fitness Healthcare",
-      "url": "https://shop.tiktok.com/us/pdp/oxyshred-grape-freeze-from-ehp-labs-natural-flavors-60-servings/1732713527293875194?source=anchor",
-      "image": "/images/shop/p-1732713527293875194.jpg",
-      "category": "Health",
-      "videoId": "7703690390045461791",
-      "handle": "partidaelena",
-      "firstSeen": "2026-11-03"
-    },
-    {
       "id": "1732688413450802170",
       "title": "[NEW] - EHPlabs OxyShred Creatine Gummies - 15.9oz (450g) Cali Cola & Cosmic Blast Flavors, 90 Gummies, HPLC-Tested, 100% Natural Flavor, No Added Sugar, Creatine Monohydrate, Gelatin Free",
       "url": "https://shop.tiktok.com/us/pdp/oxyshred-creatine-gummies-by-ehplabs-90-hplc-tested-gummies-100-natural-flavor-no-added-sugar/1732688413450802170?source=anchor",
@@ -17172,12 +17186,12 @@
       "firstSeen": "2026-11-03"
     },
     {
-      "id": "1732733476456993026",
-      "title": "RYZE The Variety Set | Mushroom Coffee, Matcha Kit Set, Hot Cocoa Starter Kit with Creamer & Accessories + Surprise Gift!",
-      "url": "https://shop.tiktok.com/us/pdp/ryze-superfoods-variety-set-mushroom-coffee-matcha-hot-cocoa/1732733476456993026?source=anchor",
-      "image": "/images/shop/p-1732733476456993026.jpg",
-      "category": "Food & Beverages",
-      "videoId": "7703687762842635550",
+      "id": "1732713527293875194",
+      "title": "[LIMITED EDITION] OxyShred Ultra Concentration Grape Freeze 60 Serve Pre Workout Dietary Supplement | Energy Boosting Product For Healthy Lifestyle Fitness Healthcare",
+      "url": "https://shop.tiktok.com/us/pdp/oxyshred-grape-freeze-from-ehp-labs-natural-flavors-60-servings/1732713527293875194?source=anchor",
+      "image": "/images/shop/p-1732713527293875194.jpg",
+      "category": "Health",
+      "videoId": "7703690390045461791",
       "handle": "partidaelena",
       "firstSeen": "2026-11-03"
     },
@@ -17190,6 +17204,16 @@
       "videoId": "7703687762842635550",
       "handle": "partidaelena",
       "firstSeen": "2026-10-29"
+    },
+    {
+      "id": "1732733476456993026",
+      "title": "RYZE The Variety Set | Mushroom Coffee, Matcha Kit Set, Hot Cocoa Starter Kit with Creamer & Accessories + Surprise Gift!",
+      "url": "https://shop.tiktok.com/us/pdp/ryze-superfoods-variety-set-mushroom-coffee-matcha-hot-cocoa/1732733476456993026?source=anchor",
+      "image": "/images/shop/p-1732733476456993026.jpg",
+      "category": "Food & Beverages",
+      "videoId": "7703687762842635550",
+      "handle": "partidaelena",
+      "firstSeen": "2026-11-03"
     },
     {
       "id": "1732323567170130007",
@@ -17452,20 +17476,20 @@
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732589630384870300",
-      "title": "HAUS LABS The Edge Lip Shaping Pencil",
-      "url": "https://shop.tiktok.com/us/pdp/haus-labs-the-edge-lip-shaping-pencil-nude-shade-longwear/1732589630384870300?source=anchor",
-      "image": "/images/shop/p-1732589630384870300.jpg",
+      "id": "1729469028834644892",
+      "title": "HAUS LABS PhD Hybrid Lip Glaze | Plumping Hydrating Sheer Lip Gloss",
+      "url": "https://shop.tiktok.com/us/pdp/haus-labs-hybrid-lip-glaze-for-glossy-plump-hydrated-lips-7ml/1729469028834644892?source=anchor",
+      "image": "/images/shop/p-1729469028834644892.jpg",
       "category": "Beauty & Personal Care",
       "videoId": "7701818570669411614",
       "handle": "partidaelena",
       "firstSeen": "2026-10-29"
     },
     {
-      "id": "1729469028834644892",
-      "title": "HAUS LABS PhD Hybrid Lip Glaze | Plumping Hydrating Sheer Lip Gloss",
-      "url": "https://shop.tiktok.com/us/pdp/haus-labs-hybrid-lip-glaze-for-glossy-plump-hydrated-lips-7ml/1729469028834644892?source=anchor",
-      "image": "/images/shop/p-1729469028834644892.jpg",
+      "id": "1732589630384870300",
+      "title": "HAUS LABS The Edge Lip Shaping Pencil",
+      "url": "https://shop.tiktok.com/us/pdp/haus-labs-the-edge-lip-shaping-pencil-nude-shade-longwear/1732589630384870300?source=anchor",
+      "image": "/images/shop/p-1732589630384870300.jpg",
       "category": "Beauty & Personal Care",
       "videoId": "7701818570669411614",
       "handle": "partidaelena",
@@ -17562,20 +17586,20 @@
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732422282334409415",
-      "title": "MOTEL Extra Low Rise Flare Jeans in Dirty Green",
-      "url": "https://shop.tiktok.com/us/pdp/motel-rocks-womens-extra-low-rise-flare-jeans-green-wash/1732422282334409415?source=anchor",
-      "image": "/images/shop/p-1732422282334409415.jpg",
+      "id": "1732564781268636359",
+      "title": "MOTEL Trudis Wrap Top in Jersey Dark Plum",
+      "url": "https://shop.tiktok.com/us/pdp/1732564781268636359?source=anchor",
+      "image": "/images/shop/p-1732564781268636359.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7700666367262903582",
       "handle": "partidaelena",
       "firstSeen": "2026-10-25"
     },
     {
-      "id": "1732564781268636359",
-      "title": "MOTEL Trudis Wrap Top in Jersey Dark Plum",
-      "url": "https://shop.tiktok.com/us/pdp/1732564781268636359?source=anchor",
-      "image": "/images/shop/p-1732564781268636359.jpg",
+      "id": "1732422282334409415",
+      "title": "MOTEL Extra Low Rise Flare Jeans in Dirty Green",
+      "url": "https://shop.tiktok.com/us/pdp/motel-rocks-womens-extra-low-rise-flare-jeans-green-wash/1732422282334409415?source=anchor",
+      "image": "/images/shop/p-1732422282334409415.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7700666367262903582",
       "handle": "partidaelena",
@@ -17932,20 +17956,20 @@
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732443969355288690",
-      "title": "athluna LunaLift Micro Sports Bra for Yoga & Low-Impact Workouts, Light Support, No Padding, Minimalist Sculpting Stretch Fitted Design, Athleisure Training for Studio & Everyday Layering",
-      "url": "https://shop.tiktok.com/us/pdp/1732443969355288690?source=anchor",
-      "image": "/images/shop/p-1732443969355288690.jpg",
+      "id": "1732444161695780978",
+      "title": "Athluna LunaAiry High Waist Seamless Active Gym Shorts - 4 in Inseam, Tight Fit, No Excess Bulk Sports Bottoms for Workout, Size S",
+      "url": "https://shop.tiktok.com/us/pdp/athluna-lunaairy-high-waist-seamless-active-shorts-4-inseam/1732444161695780978?source=anchor",
+      "image": "/images/shop/p-1732444161695780978.jpg",
       "category": "Sports & Outdoor",
       "videoId": "7698476847541030174",
       "handle": "partidaelena",
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732444161695780978",
-      "title": "Athluna LunaAiry High Waist Seamless Active Gym Shorts - 4 in Inseam, Tight Fit, No Excess Bulk Sports Bottoms for Workout, Size S",
-      "url": "https://shop.tiktok.com/us/pdp/athluna-lunaairy-high-waist-seamless-active-shorts-4-inseam/1732444161695780978?source=anchor",
-      "image": "/images/shop/p-1732444161695780978.jpg",
+      "id": "1732443969355288690",
+      "title": "athluna LunaLift Micro Sports Bra for Yoga & Low-Impact Workouts, Light Support, No Padding, Minimalist Sculpting Stretch Fitted Design, Athleisure Training for Studio & Everyday Layering",
+      "url": "https://shop.tiktok.com/us/pdp/1732443969355288690?source=anchor",
+      "image": "/images/shop/p-1732443969355288690.jpg",
       "category": "Sports & Outdoor",
       "videoId": "7698476847541030174",
       "handle": "partidaelena",
@@ -18272,16 +18296,6 @@
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732159788400677868",
-      "title": "Von Dutch Roxy Lady Women's Fitted-Straight-Flared Rayon-Spandex Comfy Yoga Bottom Pants - Female Stylish Sports Clothing",
-      "url": "https://shop.tiktok.com/us/pdp/von-dutch-yoga-bottoms-mid-rise-fitted-straight-leg-pant/1732159788400677868?source=anchor",
-      "image": "/images/shop/p-1732159788400677868.jpg",
-      "category": "Sports & Outdoor",
-      "videoId": "7695941439687068959",
-      "handle": "partidaelena",
-      "firstSeen": "2026-10-20"
-    },
-    {
       "id": "1732159785925317612",
       "title": "Von Dutch Roxy Fitted Women's Athletic Tops - Brand Active Wear, Gym Tops, Graphic Clothing, Yoga Shirts, Women's Apparel",
       "url": "https://shop.tiktok.com/us/pdp/yoga-top-rayon-spandex-blend-long-sleeves-front-zipper/1732159785925317612?source=anchor",
@@ -18290,6 +18304,16 @@
       "videoId": "7695941439687068959",
       "handle": "partidaelena",
       "firstSeen": "2026-10-21"
+    },
+    {
+      "id": "1732159788400677868",
+      "title": "Von Dutch Roxy Lady Women's Fitted-Straight-Flared Rayon-Spandex Comfy Yoga Bottom Pants - Female Stylish Sports Clothing",
+      "url": "https://shop.tiktok.com/us/pdp/von-dutch-yoga-bottoms-mid-rise-fitted-straight-leg-pant/1732159788400677868?source=anchor",
+      "image": "/images/shop/p-1732159788400677868.jpg",
+      "category": "Sports & Outdoor",
+      "videoId": "7695941439687068959",
+      "handle": "partidaelena",
+      "firstSeen": "2026-10-20"
     },
     {
       "id": "1732588646908792919",
@@ -19232,21 +19256,21 @@
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1730787952662778380",
-      "title": "Women's Graphic Print Asymmetrical Neck Tee, Fashion Chic Casual Loose Fit Oversized Vintage Graphic T-Shirt for Daily Vacation Outdoor, Ladies Clothes for Summer, Womenswear, Streetwear, Casual Breathable Comfy Top",
-      "url": "https://shop.tiktok.com/us/pdp/graphic-print-asymmetrical-neck-tee-by-women-s-fashion-casual-for-summer/1730787952662778380?source=anchor",
-      "image": "/images/shop/p-1730787952662778380.jpg",
-      "category": "Womenswear & Underwear",
-      "videoId": "7662424692564741406",
-      "handle": "partidaelena",
-      "firstSeen": "2026-10-20"
-    },
-    {
       "id": "1732424094002811238",
       "title": "American Thrift Wide Leg Pants Washed Pink",
       "url": "https://shop.tiktok.com/us/pdp/american-thrift-wide-leg-pants-washed-pink-loiter-brand/1732424094002811238?source=anchor",
       "image": "/images/shop/p-1732424094002811238.jpg",
       "category": "Menswear & Underwear",
+      "videoId": "7662424692564741406",
+      "handle": "partidaelena",
+      "firstSeen": "2026-10-20"
+    },
+    {
+      "id": "1730787952662778380",
+      "title": "Women's Graphic Print Asymmetrical Neck Tee, Fashion Chic Casual Loose Fit Oversized Vintage Graphic T-Shirt for Daily Vacation Outdoor, Ladies Clothes for Summer, Womenswear, Streetwear, Casual Breathable Comfy Top",
+      "url": "https://shop.tiktok.com/us/pdp/graphic-print-asymmetrical-neck-tee-by-women-s-fashion-casual-for-summer/1730787952662778380?source=anchor",
+      "image": "/images/shop/p-1730787952662778380.jpg",
+      "category": "Womenswear & Underwear",
       "videoId": "7662424692564741406",
       "handle": "partidaelena",
       "firstSeen": "2026-10-20"
@@ -19352,20 +19376,20 @@
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732297227023913047",
-      "title": "Cider Streetwear Low Rise Metal Detail Washed Denim Wide Leg Capri Jeans",
-      "url": "https://shop.tiktok.com/us/pdp/cider-washed-denim-low-rise-metal-detail-wide-leg-capri-jeans/1732297227023913047?source=anchor",
-      "image": "/images/shop/p-1732297227023913047.jpg",
+      "id": "1732295188543345007",
+      "title": "Cicy Bell Women's Summer Wrap Shortleeve Top - Soft Viscose, Boat Neck, Tie Back, Cinched Waist, Print, Cute Tops, Shirts, Women's Clothes",
+      "url": "https://shop.tiktok.com/us/pdp/cicy-bell-womens-summer-wrap-top-cross-tie-design-soft-viscose/1732295188543345007?source=anchor",
+      "image": "/images/shop/p-1732295188543345007.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7657959140383378718",
       "handle": "partidaelena",
       "firstSeen": "2026-10-20"
     },
     {
-      "id": "1732295188543345007",
-      "title": "Cicy Bell Women's Summer Wrap Shortleeve Top - Soft Viscose, Boat Neck, Tie Back, Cinched Waist, Print, Cute Tops, Shirts, Women's Clothes",
-      "url": "https://shop.tiktok.com/us/pdp/cicy-bell-womens-summer-wrap-top-cross-tie-design-soft-viscose/1732295188543345007?source=anchor",
-      "image": "/images/shop/p-1732295188543345007.jpg",
+      "id": "1732297227023913047",
+      "title": "Cider Streetwear Low Rise Metal Detail Washed Denim Wide Leg Capri Jeans",
+      "url": "https://shop.tiktok.com/us/pdp/cider-washed-denim-low-rise-metal-detail-wide-leg-capri-jeans/1732297227023913047?source=anchor",
+      "image": "/images/shop/p-1732297227023913047.jpg",
       "category": "Womenswear & Underwear",
       "videoId": "7657959140383378718",
       "handle": "partidaelena",
